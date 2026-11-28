@@ -1,0 +1,83 @@
+{
+  "exif_orientation_ablation": {
+    "n_affected": 23,
+    "n_control": 174,
+    "node_count_ratio": {
+      "n": 23,
+      "a": 0.6841,
+      "b": 0.9036,
+      "delta": 0.2195,
+      "ci": [
+        0.1349,
+        0.3168
+      ],
+      "p": 0.000417,
+      "worse": 0,
+      "better": 16,
+      "equal": 7
+    },
+    "node_count_ratio_control_v3": 0.8188,
+    "node_precision_iou05": {
+      "n": 23,
+      "a": 0.0507,
+      "b": 0.3752,
+      "delta": 0.3245,
+      "ci": [
+        0.1728,
+        0.4814
+      ],
+      "p": 0.001592,
+      "worse": 1,
+      "better": 15,
+      "equal": 7
+    },
+    "node_precision_iou05_control_v3": 0.3955,
+    "loose_agreement": {
+      "n": 23,
+      "a": 0.2988,
+      "b": 0.7245,
+      "delta": 0.4257,
+      "ci": [
+        0.2533,
+        0.5992
+      ],
+      "p": 0.000595,
+      "worse": 1,
+      "better": 17,
+      "equal": 5
+    },
+    "loose_agreement_control_v3": 0.7479,
+    "pooled_node_precision_iou05": {
+      "v2": 0.3614,
+      "v3": 0.3708
+    },
+    "pooled_delta": 0.0094
+  },
+  "coordinate_scale_control": {
+    "naive_denominator": {
+      "matched": 22,
+      "predicted": 195,
+      "precision": 0.1128
+    },
+    "round_to_28": {
+      "matched": 23,
+      "predicted": 195,
+      "precision": 0.1179
+    },
+    "interpretation": "A negligible difference rules out smart_resize rounding as the cause of the low-resolution localisation collapse."
+  },
+  "neutral_placeholder_control": {
+    "predicted_edges": 171,
+    "directed": 171,
+    "undirected": 0,
+    "unparseable_flag": 0,
+    "directed_rate": 1.0,
+    "directed_rate_ci95": [
+      0.978,
+      1.0
+    ],
+    "reference_undirected_share": 0.4071,
+    "fisher_exact_p": 4.061583721325019e-22,
+    "interpretation": "directed_rate near 1.0 under a neutral example means the bias is model behaviour, not imitation of the schema demonstration."
+  }
+}

@@ -1,0 +1,7 @@
+metric,estimate,ci_low,ci_high,numerator,denominator,unit,note
+text_error_rate,0.3431,0.2814,0.4106,70,204,per adjudicated predicted node,template echoes excluded; see annotation_kappa.json
+template_echo_rate,0.1053,,,24,228,per adjudicated predicted node,"instruction-following failure, reported separately"
+error_rate[FABRICATION_candidate],0.4884,,,21,43,per node in category,
+error_rate[NEEDS_EYES],0.4032,,,25,62,per node in category,
+error_rate[TEXT_AGREE],0.0769,,,2,26,per node in category,
+error_rate[TEXT_MISMATCH],0.3014,,,22,73,per node in category,

@@ -1,0 +1,442 @@
+{
+  "runs": {
+    "v3": {
+      "label": "v3 @ 1024px",
+      "n_images": 198,
+      "n_json_failed": 2,
+      "loose_agreement": {
+        "estimate": 0.7228,
+        "ci95": [
+          0.6801,
+          0.7657
+        ],
+        "numerator": 618,
+        "denominator": 855,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "node_precision_iou03": {
+        "estimate": 0.5778,
+        "ci95": [
+          0.5234,
+          0.6318
+        ],
+        "numerator": 494,
+        "denominator": 855,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "node_precision_iou05": {
+        "estimate": 0.3708,
+        "ci95": [
+          0.3198,
+          0.423
+        ],
+        "numerator": 317,
+        "denominator": 855,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "node_recall_iou05": {
+        "estimate": 0.3084,
+        "ci95": [
+          0.2638,
+          0.3542
+        ],
+        "numerator": 317,
+        "denominator": 1028,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "unmatched_pred_at_iou05": {
+        "estimate": 0.6292,
+        "ci95": [
+          0.577,
+          0.6802
+        ],
+        "numerator": 538,
+        "denominator": 855,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "unmatched_gold_at_iou05": {
+        "estimate": 0.6916,
+        "ci95": [
+          0.6458,
+          0.7362
+        ],
+        "numerator": 711,
+        "denominator": 1028,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "fabrication_candidate_rate": {
+        "estimate": 0.1626,
+        "ci95": [
+          0.1311,
+          0.1956
+        ],
+        "numerator": 139,
+        "denominator": 855,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "localisation_failure_rate": {
+        "estimate": 0.1544,
+        "ci95": [
+          0.1235,
+          0.1871
+        ],
+        "numerator": 132,
+        "denominator": 855,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "edge_precision": {
+        "estimate": 0.0171,
+        "ci95": [
+          0.007,
+          0.0298
+        ],
+        "numerator": 12,
+        "denominator": 703,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "edge_recall": {
+        "estimate": 0.0284,
+        "ci95": [
+          0.0116,
+          0.0493
+        ],
+        "numerator": 12,
+        "denominator": 423,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "arrow_direction_error": {
+        "estimate": 0.5833,
+        "ci95": [
+          0.2857,
+          0.9
+        ],
+        "numerator": 7,
+        "denominator": 12,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "under_detect_rate": {
+        "estimate": 0.5101,
+        "ci95": [
+          0.4409,
+          0.5789
+        ],
+        "numerator": 101,
+        "denominator": 198,
+        "unit": "per image",
+        "ci_method": "Wilson score"
+      },
+      "exact_node_count": {
+        "estimate": 0.3838,
+        "ci95": [
+          0.3189,
+          0.4532
+        ],
+        "numerator": 76,
+        "denominator": 198,
+        "unit": "per image",
+        "ci_method": "Wilson score"
+      },
+      "edge_over_predict": {
+        "estimate": 0.6667,
+        "ci95": [
+          0.5984,
+          0.7286
+        ],
+        "numerator": 132,
+        "denominator": 198,
+        "unit": "per image",
+        "ci_method": "Wilson score"
+      },
+      "exact_edge_count": {
+        "estimate": 0.1566,
+        "ci95": [
+          0.1125,
+          0.2137
+        ],
+        "numerator": 31,
+        "denominator": 198,
+        "unit": "per image",
+        "ci_method": "Wilson score"
+      },
+      "aggregate_node_ratio": 0.8317,
+      "aggregate_edge_ratio": 1.6619,
+      "placeholder_label_rate": 0.069,
+      "tiers": {
+        "A": 320,
+        "B": 184,
+        "C": 80,
+        "D": 132,
+        "E": 139,
+        "nobbox": 0
+      },
+      "connectors": {
+        "gold_directed": 270,
+        "gold_undirected": 153,
+        "gold_undirected_share": 0.3617,
+        "pred_directed": 703,
+        "pred_undirected": 0,
+        "pred_undirected_share": 0.0,
+        "fisher_exact_p": 8.730860216270549e-75
+      }
+    },
+    "512": {
+      "label": "512 (paired condition)",
+      "n_images": 50,
+      "n_json_failed": 0,
+      "loose_agreement": {
+        "estimate": 0.4615,
+        "ci95": [
+          0.3776,
+          0.5459
+        ],
+        "numerator": 90,
+        "denominator": 195,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "node_precision_iou03": {
+        "estimate": 0.3026,
+        "ci95": [
+          0.2248,
+          0.3816
+        ],
+        "numerator": 59,
+        "denominator": 195,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "node_precision_iou05": {
+        "estimate": 0.1128,
+        "ci95": [
+          0.0606,
+          0.1716
+        ],
+        "numerator": 22,
+        "denominator": 195,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "node_recall_iou05": {
+        "estimate": 0.0859,
+        "ci95": [
+          0.0461,
+          0.1326
+        ],
+        "numerator": 22,
+        "denominator": 256,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "unmatched_pred_at_iou05": {
+        "estimate": 0.8872,
+        "ci95": [
+          0.8284,
+          0.9394
+        ],
+        "numerator": 173,
+        "denominator": 195,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "unmatched_gold_at_iou05": {
+        "estimate": 0.9141,
+        "ci95": [
+          0.8674,
+          0.9539
+        ],
+        "numerator": 234,
+        "denominator": 256,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "fabrication_candidate_rate": {
+        "estimate": 0.3385,
+        "ci95": [
+          0.2564,
+          0.4205
+        ],
+        "numerator": 66,
+        "denominator": 195,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "localisation_failure_rate": {
+        "estimate": 0.241,
+        "ci95": [
+          0.1803,
+          0.3043
+        ],
+        "numerator": 47,
+        "denominator": 195,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "edge_precision": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "numerator": 0,
+        "denominator": 155,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "edge_recall": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "numerator": 0,
+        "denominator": 113,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "arrow_direction_error": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "numerator": 0,
+        "denominator": 0,
+        "unit": "per node/edge",
+        "ci_method": "cluster bootstrap over images"
+      },
+      "under_detect_rate": {
+        "estimate": 0.64,
+        "ci95": [
+          0.5014,
+          0.7586
+        ],
+        "numerator": 32,
+        "denominator": 50,
+        "unit": "per image",
+        "ci_method": "Wilson score"
+      },
+      "exact_node_count": {
+        "estimate": 0.34,
+        "ci95": [
+          0.2244,
+          0.4785
+        ],
+        "numerator": 17,
+        "denominator": 50,
+        "unit": "per image",
+        "ci_method": "Wilson score"
+      },
+      "edge_over_predict": {
+        "estimate": 0.54,
+        "ci95": [
+          0.404,
+          0.6703
+        ],
+        "numerator": 27,
+        "denominator": 50,
+        "unit": "per image",
+        "ci_method": "Wilson score"
+      },
+      "exact_edge_count": {
+        "estimate": 0.28,
+        "ci95": [
+          0.1747,
+          0.4167
+        ],
+        "numerator": 14,
+        "denominator": 50,
+        "unit": "per image",
+        "ci_method": "Wilson score"
+      },
+      "aggregate_node_ratio": 0.7617,
+      "aggregate_edge_ratio": 1.3717,
+      "placeholder_label_rate": 0.1231,
+      "tiers": {
+        "A": 22,
+        "B": 38,
+        "C": 22,
+        "D": 47,
+        "E": 66,
+        "nobbox": 0
+      },
+      "connectors": {
+        "gold_directed": 67,
+        "gold_undirected": 46,
+        "gold_undirected_share": 0.4071,
+        "pred_directed": 155,
+        "pred_undirected": 0,
+        "pred_undirected_share": 0.0,
+        "fisher_exact_p": 7.473204476325483e-21
+      }
+    }
+  },
+  "paired": {
+    "v3_vs_512:node_count_ratio": {
+      "n": 50,
+      "a": 0.8664,
+      "b": 0.7666,
+      "delta": -0.0998,
+      "ci": [
+        -0.1734,
+        -0.0274
+      ],
+      "p": 0.038437,
+      "worse": 26,
+      "better": 9,
+      "equal": 15
+    },
+    "v3_vs_512:node_precision_iou05": {
+      "n": 50,
+      "a": 0.339,
+      "b": 0.109,
+      "delta": -0.2299,
+      "ci": [
+        -0.3257,
+        -0.1314
+      ],
+      "p": 4.3e-05,
+      "worse": 30,
+      "better": 5,
+      "equal": 15
+    },
+    "v3_vs_512:loose_agreement": {
+      "n": 50,
+      "a": 0.7157,
+      "b": 0.4491,
+      "delta": -0.2666,
+      "ci": [
+        -0.3798,
+        -0.1497
+      ],
+      "p": 5.8e-05,
+      "worse": 33,
+      "better": 8,
+      "equal": 9
+    },
+    "v3_vs_512:predicted_edges": {
+      "n": 50,
+      "a": 3.72,
+      "b": 3.1,
+      "delta": -0.62,
+      "ci": [
+        -1.1,
+        -0.22
+      ],
+      "p": 0.003488,
+      "worse": 23,
+      "better": 9,
+      "equal": 18
+    }
+  }
+}

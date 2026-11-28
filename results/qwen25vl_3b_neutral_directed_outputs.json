@@ -1,0 +1,4019 @@
+[
+  {
+    "image_name": "1225_0055.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"刻刀\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [194, 78, 665, 630]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"Miki\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [598, 408, 797, 543]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "刻刀",
+          "shape": "rectangle",
+          "bbox": [
+            194,
+            78,
+            665,
+            630
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "Miki",
+          "shape": "rectangle",
+          "bbox": [
+            598,
+            408,
+            797,
+            543
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1212_0330.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"数据\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [247, 28, 536, 240]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"y=9?\",\n      \"shape\": \"diamond\",\n      \"bbox\": [247, 240, 536, 378]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"Y\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [492, 240, 651, 378]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"X=7\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [492, 378, 651, 516]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"X=9\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [247, 378, 536, 516]\n    },\n    {\n      \"id\": \"N6\",\n      \"text\": \"X=32\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [247, 516, 536, 654]\n    },\n    {\n      \"id\": \"N7\",\n      \"text\": \"内存\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [247, 654, 536, 792]\n    },\n    {\n      \"id\": \"N8\",\n      \"text\": \"外存\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [492, 654, 651, 792]\n    },\n    {\n      \"id\": \"N9\",\n      \"text\": \"Cash.\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [492, 792, 651, 930]\n    },\n    {\n      \"id\": \"N10\",\n      \"text\": \"X=7?\",\n      \"shape\": \"diamond\",\n      \"bbox\": [247, 792, 536, 930]\n    },\n    {\n      \"id\": \"N11\",\n      \"text\": \"Y\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [492, 792, 651, 930]\n    },\n    {\n      \"id\": \"N12\",\n      \"text\": \"天空\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [492, 930, 651, 1068]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N4\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N5\",\n      \"to\": \"N6\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N6\",\n      \"to\": \"N7\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N7\",\n      \"to\": \"N8\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N8\",\n      \"to\": \"N9\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N10\",\n      \"to\": \"N11\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N11\",\n      \"to\": \"N12\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "数据",
+          "shape": "rectangle",
+          "bbox": [
+            247,
+            28,
+            536,
+            240
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "y=9?",
+          "shape": "diamond",
+          "bbox": [
+            247,
+            240,
+            536,
+            378
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "Y",
+          "shape": "rectangle",
+          "bbox": [
+            492,
+            240,
+            651,
+            378
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "X=7",
+          "shape": "rectangle",
+          "bbox": [
+            492,
+            378,
+            651,
+            516
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "X=9",
+          "shape": "rectangle",
+          "bbox": [
+            247,
+            378,
+            536,
+            516
+          ]
+        },
+        {
+          "id": "N6",
+          "text": "X=32",
+          "shape": "rectangle",
+          "bbox": [
+            247,
+            516,
+            536,
+            654
+          ]
+        },
+        {
+          "id": "N7",
+          "text": "内存",
+          "shape": "rectangle",
+          "bbox": [
+            247,
+            654,
+            536,
+            792
+          ]
+        },
+        {
+          "id": "N8",
+          "text": "外存",
+          "shape": "rectangle",
+          "bbox": [
+            492,
+            654,
+            651,
+            792
+          ]
+        },
+        {
+          "id": "N9",
+          "text": "Cash.",
+          "shape": "rectangle",
+          "bbox": [
+            492,
+            792,
+            651,
+            930
+          ]
+        },
+        {
+          "id": "N10",
+          "text": "X=7?",
+          "shape": "diamond",
+          "bbox": [
+            247,
+            792,
+            536,
+            930
+          ]
+        },
+        {
+          "id": "N11",
+          "text": "Y",
+          "shape": "rectangle",
+          "bbox": [
+            492,
+            792,
+            651,
+            930
+          ]
+        },
+        {
+          "id": "N12",
+          "text": "天空",
+          "shape": "rectangle",
+          "bbox": [
+            492,
+            930,
+            651,
+            1068
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N4",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N5",
+          "to": "N6",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N6",
+          "to": "N7",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N7",
+          "to": "N8",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N8",
+          "to": "N9",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N10",
+          "to": "N11",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N11",
+          "to": "N12",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1228_0034.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [257, 64, 598, 243]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            257,
+            64,
+            598,
+            243
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "0116_0009.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"测试\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [148, 56, 779, 315]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"\",\n      \"shape\": \"circle\",\n      \"bbox\": [755, 179, 966, 628]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "测试",
+          "shape": "rectangle",
+          "bbox": [
+            148,
+            56,
+            779,
+            315
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "",
+          "shape": "circle",
+          "bbox": [
+            755,
+            179,
+            966,
+            628
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1222_0037.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"A\",\n      \"shape\": \"triangle\",\n      \"bbox\": [394, 95, 607, 288]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"B\",\n      \"shape\": \"circle\",\n      \"bbox\": [394, 288, 607, 401]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"C\",\n      \"shape\": \"circle\",\n      \"bbox\": [394, 401, 607, 514]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"D\",\n      \"shape\": \"circle\",\n      \"bbox\": [607, 401, 820, 514]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "A",
+          "shape": "triangle",
+          "bbox": [
+            394,
+            95,
+            607,
+            288
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "B",
+          "shape": "circle",
+          "bbox": [
+            394,
+            288,
+            607,
+            401
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "C",
+          "shape": "circle",
+          "bbox": [
+            394,
+            401,
+            607,
+            514
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "D",
+          "shape": "circle",
+          "bbox": [
+            607,
+            401,
+            820,
+            514
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1212_0253.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"一\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [198, 56, 427, 130]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"=\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [198, 130, 427, 190]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"三\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [547, 56, 750, 130]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"=\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [547, 130, 750, 190]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"三\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [307, 210, 586, 300]\n    },\n    {\n      \"id\": \"N6\",\n      \"text\": \"甲乙丙\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [307, 300, 586, 378]\n    },\n    {\n      \"id\": \"N7\",\n      \"text\": \"ABCD\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [437, 378, 586, 460]\n    },\n    {\n      \"id\": \"N8\",\n      \"text\": \"A\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [648, 275, 818, 378]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N4\",\n      \"directed\": true\n    },\n    {\n      \"from\": \"N4\",\n      \"to\": \"N5\",\n      \"directed\": true\n    },\n    {\n      \"from\": \"N5\",\n      \"to\": \"N6\",\n      \"directed\": true\n    },\n    {\n      \"from\": \"N6\",\n      \"to\": \"N7\",\n      \"directed\": true\n    },\n    {\n      \"from\": \"N7\",\n      \"to\": \"N8\",\n      \"directed\": true\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "一",
+          "shape": "rectangle",
+          "bbox": [
+            198,
+            56,
+            427,
+            130
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "=",
+          "shape": "rectangle",
+          "bbox": [
+            198,
+            130,
+            427,
+            190
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "三",
+          "shape": "rectangle",
+          "bbox": [
+            547,
+            56,
+            750,
+            130
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "=",
+          "shape": "rectangle",
+          "bbox": [
+            547,
+            130,
+            750,
+            190
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "三",
+          "shape": "rectangle",
+          "bbox": [
+            307,
+            210,
+            586,
+            300
+          ]
+        },
+        {
+          "id": "N6",
+          "text": "甲乙丙",
+          "shape": "rectangle",
+          "bbox": [
+            307,
+            300,
+            586,
+            378
+          ]
+        },
+        {
+          "id": "N7",
+          "text": "ABCD",
+          "shape": "rectangle",
+          "bbox": [
+            437,
+            378,
+            586,
+            460
+          ]
+        },
+        {
+          "id": "N8",
+          "text": "A",
+          "shape": "rectangle",
+          "bbox": [
+            648,
+            275,
+            818,
+            378
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "directed": true
+        },
+        {
+          "from": "N4",
+          "to": "N5",
+          "directed": true
+        },
+        {
+          "from": "N5",
+          "to": "N6",
+          "directed": true
+        },
+        {
+          "from": "N6",
+          "to": "N7",
+          "directed": true
+        },
+        {
+          "from": "N7",
+          "to": "N8",
+          "directed": true
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1229_0013.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [57, 69, 480, 260]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"two\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [57, 265, 480, 440]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"three\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [57, 445, 480, 620]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            57,
+            69,
+            480,
+            260
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "two",
+          "shape": "rectangle",
+          "bbox": [
+            57,
+            265,
+            480,
+            440
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "three",
+          "shape": "rectangle",
+          "bbox": [
+            57,
+            445,
+            480,
+            620
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "0126_0016.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"ready?\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [97, 65, 248, 171]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"Go!\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [248, 65, 410, 154]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"PDU\",\n      \"shape\": \"hexagon\",\n      \"bbox\": [185, 187, 375, 376]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"XDU\",\n      \"shape\": \"hexagon\",\n      \"bbox\": [185, 376, 375, 565]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"PU\",\n      \"shape\": \"hexagon\",\n      \"bbox\": [185, 565, 375, 770]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N4\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "ready?",
+          "shape": "rectangle",
+          "bbox": [
+            97,
+            65,
+            248,
+            171
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "Go!",
+          "shape": "rectangle",
+          "bbox": [
+            248,
+            65,
+            410,
+            154
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "PDU",
+          "shape": "hexagon",
+          "bbox": [
+            185,
+            187,
+            375,
+            376
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "XDU",
+          "shape": "hexagon",
+          "bbox": [
+            185,
+            376,
+            375,
+            565
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "PU",
+          "shape": "hexagon",
+          "bbox": [
+            185,
+            565,
+            375,
+            770
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N4",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1212_0318.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"数据\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [125, 26, 267, 108]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"x=1,y=2\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [125, 149, 267, 212]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"z=7,z=7\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [125, 235, 267, 300]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"x=7,No\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [293, 358, 435, 421]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"x=9,y=x\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [293, 445, 435, 508]\n    },\n    {\n      \"id\": \"N6\",\n      \"text\": \"77983\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [501, 575, 649, 648]\n    },\n    {\n      \"id\": \"N7\",\n      \"text\": \"z=x+y\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [501, 672, 649, 745]\n    },\n    {\n      \"id\": \"N8\",\n      \"text\": \"结束\",\n      \"shape\": \"ellipse\",\n      \"bbox\": [525, 799, 671, 913]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N4\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N5\",\n      \"to\": \"N6\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N6\",\n      \"to\": \"N7\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N7\",\n      \"to\": \"N8\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "数据",
+          "shape": "rectangle",
+          "bbox": [
+            125,
+            26,
+            267,
+            108
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "x=1,y=2",
+          "shape": "rectangle",
+          "bbox": [
+            125,
+            149,
+            267,
+            212
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "z=7,z=7",
+          "shape": "rectangle",
+          "bbox": [
+            125,
+            235,
+            267,
+            300
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "x=7,No",
+          "shape": "rectangle",
+          "bbox": [
+            293,
+            358,
+            435,
+            421
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "x=9,y=x",
+          "shape": "rectangle",
+          "bbox": [
+            293,
+            445,
+            435,
+            508
+          ]
+        },
+        {
+          "id": "N6",
+          "text": "77983",
+          "shape": "rectangle",
+          "bbox": [
+            501,
+            575,
+            649,
+            648
+          ]
+        },
+        {
+          "id": "N7",
+          "text": "z=x+y",
+          "shape": "rectangle",
+          "bbox": [
+            501,
+            672,
+            649,
+            745
+          ]
+        },
+        {
+          "id": "N8",
+          "text": "结束",
+          "shape": "ellipse",
+          "bbox": [
+            525,
+            799,
+            671,
+            913
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N4",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N5",
+          "to": "N6",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N6",
+          "to": "N7",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N7",
+          "to": "N8",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1212_0364.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"自然选择\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [140, 115, 216, 387]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"进化计算\",\n      \"shape\": \"circle\",\n      \"bbox\": [359, 115, 599, 387]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"爬山算法\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [359, 379, 618, 448]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"全局最优\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [359, 470, 618, 640]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"是否?\",\n      \"shape\": \"diamond\",\n      \"bbox\": [359, 672, 618, 842]\n    },\n    {\n      \"id\": \"N6\",\n      \"text\": \"是\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [359, 874, 618, 943]\n    },\n    {\n      \"id\": \"N7\",\n      \"text\": \"否\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [359, 874, 618, 943]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N4\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N5\",\n      \"to\": \"N6\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N5\",\n      \"to\": \"N7\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "自然选择",
+          "shape": "rectangle",
+          "bbox": [
+            140,
+            115,
+            216,
+            387
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "进化计算",
+          "shape": "circle",
+          "bbox": [
+            359,
+            115,
+            599,
+            387
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "爬山算法",
+          "shape": "rectangle",
+          "bbox": [
+            359,
+            379,
+            618,
+            448
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "全局最优",
+          "shape": "rectangle",
+          "bbox": [
+            359,
+            470,
+            618,
+            640
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "是否?",
+          "shape": "diamond",
+          "bbox": [
+            359,
+            672,
+            618,
+            842
+          ]
+        },
+        {
+          "id": "N6",
+          "text": "是",
+          "shape": "rectangle",
+          "bbox": [
+            359,
+            874,
+            618,
+            943
+          ]
+        },
+        {
+          "id": "N7",
+          "text": "否",
+          "shape": "rectangle",
+          "bbox": [
+            359,
+            874,
+            618,
+            943
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N4",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N5",
+          "to": "N6",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N5",
+          "to": "N7",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1220_0116.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"A\",\n      \"shape\": \"hexagon\",\n      \"bbox\": [328, 140, 516, 339]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"B\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [557, 328, 735, 446]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"C\",\n      \"shape\": \"hexagon\",\n      \"bbox\": [662, 131, 849, 249]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "A",
+          "shape": "hexagon",
+          "bbox": [
+            328,
+            140,
+            516,
+            339
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "B",
+          "shape": "rectangle",
+          "bbox": [
+            557,
+            328,
+            735,
+            446
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "C",
+          "shape": "hexagon",
+          "bbox": [
+            662,
+            131,
+            849,
+            249
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1212_0222.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"PBL组\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [198, 246, 375, 360]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"班级\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [540, 88, 693, 213]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"小组\",\n      \"shape\": \"diamond\",\n      \"bbox\": [828, 150, 982, 273]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"区别\",\n      \"shape\": \"diamond\",\n      \"bbox\": [353, 246, 516, 360]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"足夸到王\",\n      \"shape\": \"diamond\",\n      \"bbox\": [540, 308, 703, 431]\n    },\n    {\n      \"id\": \"N6\",\n      \"text\": \"老师\",\n      \"shape\": \"circle\",\n      \"bbox\": [353, 360, 516, 483]\n    },\n    {\n      \"id\": \"N7\",\n      \"text\": \"教学\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [198, 400, 375, 523]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N4\",\n      \"to\": \"N6\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N5\",\n      \"to\": \"N6\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N6\",\n      \"to\": \"N7\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N7\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "PBL组",
+          "shape": "rectangle",
+          "bbox": [
+            198,
+            246,
+            375,
+            360
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "班级",
+          "shape": "rectangle",
+          "bbox": [
+            540,
+            88,
+            693,
+            213
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "小组",
+          "shape": "diamond",
+          "bbox": [
+            828,
+            150,
+            982,
+            273
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "区别",
+          "shape": "diamond",
+          "bbox": [
+            353,
+            246,
+            516,
+            360
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "足夸到王",
+          "shape": "diamond",
+          "bbox": [
+            540,
+            308,
+            703,
+            431
+          ]
+        },
+        {
+          "id": "N6",
+          "text": "老师",
+          "shape": "circle",
+          "bbox": [
+            353,
+            360,
+            516,
+            483
+          ]
+        },
+        {
+          "id": "N7",
+          "text": "教学",
+          "shape": "rectangle",
+          "bbox": [
+            198,
+            400,
+            375,
+            523
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N4",
+          "to": "N6",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N5",
+          "to": "N6",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N6",
+          "to": "N7",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N7",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1212_0379.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [235, 98, 376, 224]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"n\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [235, 241, 389, 318]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"a\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [482, 318, 733, 456]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            235,
+            98,
+            376,
+            224
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "n",
+          "shape": "rectangle",
+          "bbox": [
+            235,
+            241,
+            389,
+            318
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "a",
+          "shape": "rectangle",
+          "bbox": [
+            482,
+            318,
+            733,
+            456
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1212_0246.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [135, 164, 278, 249]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [308, 164, 451, 249]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [581, 164, 724, 249]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [855, 285, 908, 368]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            135,
+            164,
+            278,
+            249
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            308,
+            164,
+            451,
+            249
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            581,
+            164,
+            724,
+            249
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            855,
+            285,
+            908,
+            368
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1212_0324.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"吃饭\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [164, 98, 375, 302]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"不吃饭\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [164, 302, 375, 414]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"打人\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [430, 98, 579, 302]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"有仇\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [430, 302, 579, 414]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"天敌\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [634, 98, 845, 302]\n    },\n    {\n      \"id\": \"N6\",\n      \"text\": \"无敌\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [634, 302, 845, 414]\n    },\n    {\n      \"id\": \"N7\",\n      \"text\": \"无手水\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [288, 400, 558, 597]\n    },\n    {\n      \"id\": \"N8\",\n      \"text\": \"这些人都不\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [288, 597, 558, 710]\n    },\n    {\n      \"id\": \"N9\",\n      \"text\": \"饿了\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [599, 400, 776, 597]\n    },\n    {\n      \"id\": \"N10\",\n      \"text\": \"生饭无法\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [599, 597, 776, 710]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N5\",\n      \"to\": \"N6\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N7\",\n      \"to\": \"N8\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N9\",\n      \"to\": \"N10\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "吃饭",
+          "shape": "rectangle",
+          "bbox": [
+            164,
+            98,
+            375,
+            302
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "不吃饭",
+          "shape": "rectangle",
+          "bbox": [
+            164,
+            302,
+            375,
+            414
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "打人",
+          "shape": "rectangle",
+          "bbox": [
+            430,
+            98,
+            579,
+            302
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "有仇",
+          "shape": "rectangle",
+          "bbox": [
+            430,
+            302,
+            579,
+            414
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "天敌",
+          "shape": "rectangle",
+          "bbox": [
+            634,
+            98,
+            845,
+            302
+          ]
+        },
+        {
+          "id": "N6",
+          "text": "无敌",
+          "shape": "rectangle",
+          "bbox": [
+            634,
+            302,
+            845,
+            414
+          ]
+        },
+        {
+          "id": "N7",
+          "text": "无手水",
+          "shape": "rectangle",
+          "bbox": [
+            288,
+            400,
+            558,
+            597
+          ]
+        },
+        {
+          "id": "N8",
+          "text": "这些人都不",
+          "shape": "rectangle",
+          "bbox": [
+            288,
+            597,
+            558,
+            710
+          ]
+        },
+        {
+          "id": "N9",
+          "text": "饿了",
+          "shape": "rectangle",
+          "bbox": [
+            599,
+            400,
+            776,
+            597
+          ]
+        },
+        {
+          "id": "N10",
+          "text": "生饭无法",
+          "shape": "rectangle",
+          "bbox": [
+            599,
+            597,
+            776,
+            710
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N5",
+          "to": "N6",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N7",
+          "to": "N8",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N9",
+          "to": "N10",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1218_0007.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"利用\",\n      \"shape\": \"hexagon\",\n      \"bbox\": [146, 128, 395, 317]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"弃用\",\n      \"shape\": \"hexagon\",\n      \"bbox\": [573, 128, 822, 317]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"结果\",\n      \"shape\": \"ellipse\",\n      \"bbox\": [287, 347, 702, 571]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "利用",
+          "shape": "hexagon",
+          "bbox": [
+            146,
+            128,
+            395,
+            317
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "弃用",
+          "shape": "hexagon",
+          "bbox": [
+            573,
+            128,
+            822,
+            317
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "结果",
+          "shape": "ellipse",
+          "bbox": [
+            287,
+            347,
+            702,
+            571
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1217_0066.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"NLP\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [304, 65, 811, 309]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"chatGPT\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [17, 536, 392, 804]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"OpenAI\",\n      \"shape\": \"circle\",\n      \"bbox\": [448, 478, 710, 697]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"alphaTP3\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [692, 292, 956, 711]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N1\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N1\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "NLP",
+          "shape": "rectangle",
+          "bbox": [
+            304,
+            65,
+            811,
+            309
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "chatGPT",
+          "shape": "rectangle",
+          "bbox": [
+            17,
+            536,
+            392,
+            804
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "OpenAI",
+          "shape": "circle",
+          "bbox": [
+            448,
+            478,
+            710,
+            697
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "alphaTP3",
+          "shape": "rectangle",
+          "bbox": [
+            692,
+            292,
+            956,
+            711
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N1",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N1",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1229_0055.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"A\",\n      \"shape\": \"diamond\",\n      \"bbox\": [429, 108, 526, 227]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"B\",\n      \"shape\": \"circle\",\n      \"bbox\": [429, 227, 526, 335]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"C\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [249, 248, 381, 390]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"D\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [684, 238, 848, 385]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"E\",\n      \"shape\": \"ellipse\",\n      \"bbox\": [392, 394, 499, 525]\n    },\n    {\n      \"id\": \"N6\",\n      \"text\": \"F\",\n      \"shape\": \"ellipse\",\n      \"bbox\": [527, 394, 614, 530]\n    },\n    {\n      \"id\": \"N7\",\n      \"text\": \"G\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [446, 508, 502, 635]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N5\",\n      \"to\": \"N6\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N6\",\n      \"to\": \"N7\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "A",
+          "shape": "diamond",
+          "bbox": [
+            429,
+            108,
+            526,
+            227
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "B",
+          "shape": "circle",
+          "bbox": [
+            429,
+            227,
+            526,
+            335
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "C",
+          "shape": "rectangle",
+          "bbox": [
+            249,
+            248,
+            381,
+            390
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "D",
+          "shape": "rectangle",
+          "bbox": [
+            684,
+            238,
+            848,
+            385
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "E",
+          "shape": "ellipse",
+          "bbox": [
+            392,
+            394,
+            499,
+            525
+          ]
+        },
+        {
+          "id": "N6",
+          "text": "F",
+          "shape": "ellipse",
+          "bbox": [
+            527,
+            394,
+            614,
+            530
+          ]
+        },
+        {
+          "id": "N7",
+          "text": "G",
+          "shape": "rectangle",
+          "bbox": [
+            446,
+            508,
+            502,
+            635
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N5",
+          "to": "N6",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N6",
+          "to": "N7",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1212_0240.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [204, 178, 325, 336]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [403, 209, 582, 336]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"circle\",\n      \"bbox\": [633, 133, 791, 304]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            204,
+            178,
+            325,
+            336
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            403,
+            209,
+            582,
+            336
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "exact handwritten text",
+          "shape": "circle",
+          "bbox": [
+            633,
+            133,
+            791,
+            304
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1228_0011.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [108, 164, 507, 598]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"triangle\",\n      \"shape\": \"triangle\",\n      \"bbox\": [165, 532, 596, 827]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            108,
+            164,
+            507,
+            598
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "triangle",
+          "shape": "triangle",
+          "bbox": [
+            165,
+            532,
+            596,
+            827
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1222_0019.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"WeChat\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [245, 167, 668, 249]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"QQ\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [245, 319, 668, 401]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"Facebook\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [245, 462, 668, 544]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "WeChat",
+          "shape": "rectangle",
+          "bbox": [
+            245,
+            167,
+            668,
+            249
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "QQ",
+          "shape": "rectangle",
+          "bbox": [
+            245,
+            319,
+            668,
+            401
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "Facebook",
+          "shape": "rectangle",
+          "bbox": [
+            245,
+            462,
+            668,
+            544
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1218_0070.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"A\",\n      \"shape\": \"triangle\",\n      \"bbox\": [415, 180, 647, 390]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"B\",\n      \"shape\": \"circle\",\n      \"bbox\": [398, 405, 548, 557]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"C\",\n      \"shape\": \"circle\",\n      \"bbox\": [576, 405, 671, 557]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N1\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "A",
+          "shape": "triangle",
+          "bbox": [
+            415,
+            180,
+            647,
+            390
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "B",
+          "shape": "circle",
+          "bbox": [
+            398,
+            405,
+            548,
+            557
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "C",
+          "shape": "circle",
+          "bbox": [
+            576,
+            405,
+            671,
+            557
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N1",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "0119_0001.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [47, 506, 289, 962]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [600, 738, 890, 911]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [600, 738, 890, 911]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N1\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            47,
+            506,
+            289,
+            962
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            600,
+            738,
+            890,
+            911
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            600,
+            738,
+            890,
+            911
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N1",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1223_0026.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"车\",\n      \"shape\": \"circle\",\n      \"bbox\": [249, 57, 386, 214]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"离合器\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [15, 327, 162, 772]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"刹车\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [250, 327, 485, 826]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"油门\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [550, 463, 699, 864]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N1\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N1\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "车",
+          "shape": "circle",
+          "bbox": [
+            249,
+            57,
+            386,
+            214
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "离合器",
+          "shape": "rectangle",
+          "bbox": [
+            15,
+            327,
+            162,
+            772
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "刹车",
+          "shape": "rectangle",
+          "bbox": [
+            250,
+            327,
+            485,
+            826
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "油门",
+          "shape": "rectangle",
+          "bbox": [
+            550,
+            463,
+            699,
+            864
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N1",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N1",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1220_0065.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"艺术\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [347, 158, 496, 275]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"灵感\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [652, 105, 803, 226]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"人工智能\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [347, 318, 506, 440]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"大车跑!\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [652, 318, 803, 440]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "艺术",
+          "shape": "rectangle",
+          "bbox": [
+            347,
+            158,
+            496,
+            275
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "灵感",
+          "shape": "rectangle",
+          "bbox": [
+            652,
+            105,
+            803,
+            226
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "人工智能",
+          "shape": "rectangle",
+          "bbox": [
+            347,
+            318,
+            506,
+            440
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "大车跑!",
+          "shape": "rectangle",
+          "bbox": [
+            652,
+            318,
+            803,
+            440
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1217_0030.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [469, 117, 578, 238]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [405, 283, 553, 380]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [508, 432, 595, 501]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            469,
+            117,
+            578,
+            238
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            405,
+            283,
+            553,
+            380
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            508,
+            432,
+            595,
+            501
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1220_0050.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [0, 0, 1035, 756]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            0,
+            0,
+            1035,
+            756
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1229_0048.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"A\",\n      \"shape\": \"ellipse\",\n      \"bbox\": [245, 70, 336, 280]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"B\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [245, 309, 336, 400]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"C\",\n      \"shape\": \"ellipse\",\n      \"bbox\": [336, 126, 448, 470]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"D\",\n      \"shape\": \"ellipse\",\n      \"bbox\": [448, 126, 549, 382]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"E\",\n      \"shape\": \"ellipse\",\n      \"bbox\": [549, 67, 649, 382]\n    },\n    {\n      \"id\": \"N6\",\n      \"text\": \"F\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [549, 309, 649, 400]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N4\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N5\",\n      \"to\": \"N6\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "A",
+          "shape": "ellipse",
+          "bbox": [
+            245,
+            70,
+            336,
+            280
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "B",
+          "shape": "rectangle",
+          "bbox": [
+            245,
+            309,
+            336,
+            400
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "C",
+          "shape": "ellipse",
+          "bbox": [
+            336,
+            126,
+            448,
+            470
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "D",
+          "shape": "ellipse",
+          "bbox": [
+            448,
+            126,
+            549,
+            382
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "E",
+          "shape": "ellipse",
+          "bbox": [
+            549,
+            67,
+            649,
+            382
+          ]
+        },
+        {
+          "id": "N6",
+          "text": "F",
+          "shape": "rectangle",
+          "bbox": [
+            549,
+            309,
+            649,
+            400
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N4",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N5",
+          "to": "N6",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1212_0377.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"B\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [319, 158, 461, 237]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"->\",\n      \"shape\": \"arrow\",\n      \"bbox\": [461, 177, 523, 210]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"C\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [547, 160, 684, 240]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"A\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [319, 233, 461, 314]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"E\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [547, 304, 684, 418]\n    },\n    {\n      \"id\": \"N6\",\n      \"text\": \"FncI\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [670, 440, 815, 554]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N4\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N5\",\n      \"to\": \"N6\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "B",
+          "shape": "rectangle",
+          "bbox": [
+            319,
+            158,
+            461,
+            237
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "->",
+          "shape": "arrow",
+          "bbox": [
+            461,
+            177,
+            523,
+            210
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "C",
+          "shape": "rectangle",
+          "bbox": [
+            547,
+            160,
+            684,
+            240
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "A",
+          "shape": "rectangle",
+          "bbox": [
+            319,
+            233,
+            461,
+            314
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "E",
+          "shape": "rectangle",
+          "bbox": [
+            547,
+            304,
+            684,
+            418
+          ]
+        },
+        {
+          "id": "N6",
+          "text": "FncI",
+          "shape": "rectangle",
+          "bbox": [
+            670,
+            440,
+            815,
+            554
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N4",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N5",
+          "to": "N6",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1218_0044.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"A\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [465, 98, 575, 148]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"B\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [335, 192, 445, 242]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"C\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [600, 192, 710, 242]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"D\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [465, 320, 575, 370]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"E\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [465, 418, 575, 468]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N1\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N4\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "A",
+          "shape": "rectangle",
+          "bbox": [
+            465,
+            98,
+            575,
+            148
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "B",
+          "shape": "rectangle",
+          "bbox": [
+            335,
+            192,
+            445,
+            242
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "C",
+          "shape": "rectangle",
+          "bbox": [
+            600,
+            192,
+            710,
+            242
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "D",
+          "shape": "rectangle",
+          "bbox": [
+            465,
+            320,
+            575,
+            370
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "E",
+          "shape": "rectangle",
+          "bbox": [
+            465,
+            418,
+            575,
+            468
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N1",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N4",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1220_0067.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"八个W\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [435, 148, 607, 290]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"压得撑\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [298, 318, 460, 457]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"天动来\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [496, 322, 668, 461]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"右药新\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [704, 325, 876, 464]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N1\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N1\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "八个W",
+          "shape": "rectangle",
+          "bbox": [
+            435,
+            148,
+            607,
+            290
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "压得撑",
+          "shape": "rectangle",
+          "bbox": [
+            298,
+            318,
+            460,
+            457
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "天动来",
+          "shape": "rectangle",
+          "bbox": [
+            496,
+            322,
+            668,
+            461
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "右药新",
+          "shape": "rectangle",
+          "bbox": [
+            704,
+            325,
+            876,
+            464
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N1",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N1",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1212_0106.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"开始\",\n      \"shape\": \"ellipse\",\n      \"bbox\": [408, 65, 587, 159]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"赋值\",\n      \"shape\": \"ellipse\",\n      \"bbox\": [408, 159, 587, 252]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"真假\",\n      \"shape\": \"diamond\",\n      \"bbox\": [408, 252, 587, 345]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"真\",\n      \"shape\": \"ellipse\",\n      \"bbox\": [408, 345, 587, 438]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"代码块\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [408, 438, 587, 531]\n    },\n    {\n      \"id\": \"N6\",\n      \"text\": \"假\",\n      \"shape\": \"ellipse\",\n      \"bbox\": [408, 531, 587, 624]\n    },\n    {\n      \"id\": \"N7\",\n      \"text\": \"结束\",\n      \"shape\": \"ellipse\",\n      \"bbox\": [408, 624, 587, 717]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N4\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N5\",\n      \"to\": \"N6\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N6\",\n      \"to\": \"N7\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "开始",
+          "shape": "ellipse",
+          "bbox": [
+            408,
+            65,
+            587,
+            159
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "赋值",
+          "shape": "ellipse",
+          "bbox": [
+            408,
+            159,
+            587,
+            252
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "真假",
+          "shape": "diamond",
+          "bbox": [
+            408,
+            252,
+            587,
+            345
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "真",
+          "shape": "ellipse",
+          "bbox": [
+            408,
+            345,
+            587,
+            438
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "代码块",
+          "shape": "rectangle",
+          "bbox": [
+            408,
+            438,
+            587,
+            531
+          ]
+        },
+        {
+          "id": "N6",
+          "text": "假",
+          "shape": "ellipse",
+          "bbox": [
+            408,
+            531,
+            587,
+            624
+          ]
+        },
+        {
+          "id": "N7",
+          "text": "结束",
+          "shape": "ellipse",
+          "bbox": [
+            408,
+            624,
+            587,
+            717
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N4",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N5",
+          "to": "N6",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N6",
+          "to": "N7",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1212_0355.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [76, 184, 159, 584]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"1\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [168, 184, 341, 277]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"2\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [168, 280, 341, 372]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"3\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [168, 375, 341, 467]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"4\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [168, 470, 341, 562]\n    },\n    {\n      \"id\": \"N6\",\n      \"text\": \"5\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [168, 565, 341, 657]\n    },\n    {\n      \"id\": \"N7\",\n      \"text\": \"A\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [458, 243, 621, 335]\n    },\n    {\n      \"id\": \"N8\",\n      \"text\": \"B\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [458, 338, 621, 429]\n    },\n    {\n      \"id\": \"N9\",\n      \"text\": \"C\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [458, 432, 621, 523]\n    },\n    {\n      \"id\": \"N10\",\n      \"text\": \"D\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [634, 243, 727, 497]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N4\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N5\",\n      \"to\": \"N6\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N6\",\n      \"to\": \"N7\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N6\",\n      \"to\": \"N8\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N6\",\n      \"to\": \"N9\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N7\",\n      \"to\": \"N10\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N8\",\n      \"to\": \"N10\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N9\",\n      \"to\": \"N10\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N10\",\n      \"to\": \"生存\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            76,
+            184,
+            159,
+            584
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "1",
+          "shape": "rectangle",
+          "bbox": [
+            168,
+            184,
+            341,
+            277
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "2",
+          "shape": "rectangle",
+          "bbox": [
+            168,
+            280,
+            341,
+            372
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "3",
+          "shape": "rectangle",
+          "bbox": [
+            168,
+            375,
+            341,
+            467
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "4",
+          "shape": "rectangle",
+          "bbox": [
+            168,
+            470,
+            341,
+            562
+          ]
+        },
+        {
+          "id": "N6",
+          "text": "5",
+          "shape": "rectangle",
+          "bbox": [
+            168,
+            565,
+            341,
+            657
+          ]
+        },
+        {
+          "id": "N7",
+          "text": "A",
+          "shape": "rectangle",
+          "bbox": [
+            458,
+            243,
+            621,
+            335
+          ]
+        },
+        {
+          "id": "N8",
+          "text": "B",
+          "shape": "rectangle",
+          "bbox": [
+            458,
+            338,
+            621,
+            429
+          ]
+        },
+        {
+          "id": "N9",
+          "text": "C",
+          "shape": "rectangle",
+          "bbox": [
+            458,
+            432,
+            621,
+            523
+          ]
+        },
+        {
+          "id": "N10",
+          "text": "D",
+          "shape": "rectangle",
+          "bbox": [
+            634,
+            243,
+            727,
+            497
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N4",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N5",
+          "to": "N6",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N6",
+          "to": "N7",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N6",
+          "to": "N8",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N6",
+          "to": "N9",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N7",
+          "to": "N10",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N8",
+          "to": "N10",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N9",
+          "to": "N10",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N10",
+          "to": "生存",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1229_0017.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [154, 86, 579, 550]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            154,
+            86,
+            579,
+            550
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1229_0037.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"four\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [135, 246, 308, 370]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"stage\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [349, 270, 522, 444]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"one\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [662, 161, 799, 251]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"two\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [617, 380, 772, 484]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"three\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [135, 438, 310, 526]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "four",
+          "shape": "rectangle",
+          "bbox": [
+            135,
+            246,
+            308,
+            370
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "stage",
+          "shape": "rectangle",
+          "bbox": [
+            349,
+            270,
+            522,
+            444
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "one",
+          "shape": "rectangle",
+          "bbox": [
+            662,
+            161,
+            799,
+            251
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "two",
+          "shape": "rectangle",
+          "bbox": [
+            617,
+            380,
+            772,
+            484
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "three",
+          "shape": "rectangle",
+          "bbox": [
+            135,
+            438,
+            310,
+            526
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1223_0004.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"Fucidin Cream\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [227, 64, 735, 280]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"C31H48O6\",\n      \"shape\": \"hexagon\",\n      \"bbox\": [43, 480, 381, 859]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"Laboratories\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [572, 478, 926, 788]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N1\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "Fucidin Cream",
+          "shape": "rectangle",
+          "bbox": [
+            227,
+            64,
+            735,
+            280
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "C31H48O6",
+          "shape": "hexagon",
+          "bbox": [
+            43,
+            480,
+            381,
+            859
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "Laboratories",
+          "shape": "rectangle",
+          "bbox": [
+            572,
+            478,
+            926,
+            788
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N1",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1212_0161.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"01\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [187, 196, 345, 331]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"02\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [373, 218, 485, 327]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"03\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [574, 190, 674, 310]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"04\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [772, 220, 856, 324]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "01",
+          "shape": "rectangle",
+          "bbox": [
+            187,
+            196,
+            345,
+            331
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "02",
+          "shape": "rectangle",
+          "bbox": [
+            373,
+            218,
+            485,
+            327
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "03",
+          "shape": "rectangle",
+          "bbox": [
+            574,
+            190,
+            674,
+            310
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "04",
+          "shape": "rectangle",
+          "bbox": [
+            772,
+            220,
+            856,
+            324
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1218_0065.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"p\",\n      \"shape\": \"circle\",\n      \"bbox\": [475, 176, 589, 330]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"c\",\n      \"shape\": \"circle\",\n      \"bbox\": [589, 176, 703, 330]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"θ\",\n      \"shape\": \"circle\",\n      \"bbox\": [475, 416, 589, 560]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"δ\",\n      \"shape\": \"circle\",\n      \"bbox\": [589, 416, 703, 560]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "p",
+          "shape": "circle",
+          "bbox": [
+            475,
+            176,
+            589,
+            330
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "c",
+          "shape": "circle",
+          "bbox": [
+            589,
+            176,
+            703,
+            330
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "θ",
+          "shape": "circle",
+          "bbox": [
+            475,
+            416,
+            589,
+            560
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "δ",
+          "shape": "circle",
+          "bbox": [
+            589,
+            416,
+            703,
+            560
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1212_0273.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"开始\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [275, 69, 400, 148]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"数据\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [275, 199, 400, 266]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"X=1?\",\n      \"shape\": \"diamond\",\n      \"bbox\": [275, 348, 400, 421]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"是\",\n      \"shape\": \"diamond\",\n      \"bbox\": [320, 448, 435, 521]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"执行\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [275, 494, 400, 580]\n    },\n    {\n      \"id\": \"N6\",\n      \"text\": \"X=3?\",\n      \"shape\": \"diamond\",\n      \"bbox\": [320, 580, 435, 653]\n    },\n    {\n      \"id\": \"N7\",\n      \"text\": \"否\",\n      \"shape\": \"diamond\",\n      \"bbox\": [320, 681, 435, 754]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N4\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N6\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N6\",\n      \"to\": \"N7\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N7\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "开始",
+          "shape": "rectangle",
+          "bbox": [
+            275,
+            69,
+            400,
+            148
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "数据",
+          "shape": "rectangle",
+          "bbox": [
+            275,
+            199,
+            400,
+            266
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "X=1?",
+          "shape": "diamond",
+          "bbox": [
+            275,
+            348,
+            400,
+            421
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "是",
+          "shape": "diamond",
+          "bbox": [
+            320,
+            448,
+            435,
+            521
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "执行",
+          "shape": "rectangle",
+          "bbox": [
+            275,
+            494,
+            400,
+            580
+          ]
+        },
+        {
+          "id": "N6",
+          "text": "X=3?",
+          "shape": "diamond",
+          "bbox": [
+            320,
+            580,
+            435,
+            653
+          ]
+        },
+        {
+          "id": "N7",
+          "text": "否",
+          "shape": "diamond",
+          "bbox": [
+            320,
+            681,
+            435,
+            754
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N4",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N6",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N6",
+          "to": "N7",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N7",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1227_0026.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"begin\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [300, 68, 470, 165]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"ok?\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [323, 169, 500, 405]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"No\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [450, 283, 607, 383]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"Yes\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [323, 407, 500, 520]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"beautiful\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [323, 528, 508, 628]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N4\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "begin",
+          "shape": "rectangle",
+          "bbox": [
+            300,
+            68,
+            470,
+            165
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "ok?",
+          "shape": "rectangle",
+          "bbox": [
+            323,
+            169,
+            500,
+            405
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "No",
+          "shape": "rectangle",
+          "bbox": [
+            450,
+            283,
+            607,
+            383
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "Yes",
+          "shape": "rectangle",
+          "bbox": [
+            323,
+            407,
+            500,
+            520
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "beautiful",
+          "shape": "rectangle",
+          "bbox": [
+            323,
+            528,
+            508,
+            628
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N4",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1222_0075.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [145, 117, 360, 249]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"LIMK\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [508, 109, 719, 249]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"已集\",\n      \"shape\": \"hexagon\",\n      \"bbox\": [360, 290, 599, 546]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"整理\",\n      \"shape\": \"hexagon\",\n      \"bbox\": [599, 308, 747, 460]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"5000phonee\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [747, 310, 909, 460]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            145,
+            117,
+            360,
+            249
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "LIMK",
+          "shape": "rectangle",
+          "bbox": [
+            508,
+            109,
+            719,
+            249
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "已集",
+          "shape": "hexagon",
+          "bbox": [
+            360,
+            290,
+            599,
+            546
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "整理",
+          "shape": "hexagon",
+          "bbox": [
+            599,
+            308,
+            747,
+            460
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "5000phonee",
+          "shape": "rectangle",
+          "bbox": [
+            747,
+            310,
+            909,
+            460
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1225_0075.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"First.\",\n      \"shape\": \"ellipse\",\n      \"bbox\": [14, 75, 186, 421]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"dog\",\n      \"shape\": \"circle\",\n      \"bbox\": [330, 280, 590, 494]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"apple\",\n      \"shape\": \"diamond\",\n      \"bbox\": [655, 309, 910, 682]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "First.",
+          "shape": "ellipse",
+          "bbox": [
+            14,
+            75,
+            186,
+            421
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "dog",
+          "shape": "circle",
+          "bbox": [
+            330,
+            280,
+            590,
+            494
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "apple",
+          "shape": "diamond",
+          "bbox": [
+            655,
+            309,
+            910,
+            682
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1228_0014.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"data?\",\n      \"shape\": \"diamond\",\n      \"bbox\": [456, 107, 689, 273]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"1\",\n      \"shape\": \"triangle\",\n      \"bbox\": [223, 344, 372, 499]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"11\",\n      \"shape\": \"triangle\",\n      \"bbox\": [658, 316, 787, 466]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N1\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "data?",
+          "shape": "diamond",
+          "bbox": [
+            456,
+            107,
+            689,
+            273
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "1",
+          "shape": "triangle",
+          "bbox": [
+            223,
+            344,
+            372,
+            499
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "11",
+          "shape": "triangle",
+          "bbox": [
+            658,
+            316,
+            787,
+            466
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N1",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1228_0033.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [74, 165, 589, 880]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            74,
+            165,
+            589,
+            880
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1222_0029.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [307, 384, 459, 463]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"hub\",\n      \"shape\": \"hexagon\",\n      \"bbox\": [520, 345, 690, 434]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            307,
+            384,
+            459,
+            463
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "hub",
+          "shape": "hexagon",
+          "bbox": [
+            520,
+            345,
+            690,
+            434
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1223_0060.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"exact handwritten text\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [405, 186, 567, 279]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"B\",\n      \"shape\": \"circle\",\n      \"bbox\": [667, 407, 739, 489]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "exact handwritten text",
+          "shape": "rectangle",
+          "bbox": [
+            405,
+            186,
+            567,
+            279
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "B",
+          "shape": "circle",
+          "bbox": [
+            667,
+            407,
+            739,
+            489
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1227_0034.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"星\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [468, 109, 579, 220]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"西\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [468, 220, 579, 329]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"奥\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [468, 329, 579, 438]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "星",
+          "shape": "rectangle",
+          "bbox": [
+            468,
+            109,
+            579,
+            220
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "西",
+          "shape": "rectangle",
+          "bbox": [
+            468,
+            220,
+            579,
+            329
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "奥",
+          "shape": "rectangle",
+          "bbox": [
+            468,
+            329,
+            579,
+            438
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1212_0076.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"流程图\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [56, 47, 289, 543]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"开始\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [325, 56, 573, 158]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"步骤1\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [325, 240, 573, 352]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"步骤2\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [325, 435, 573, 579]\n    },\n    {\n      \"id\": \"N5\",\n      \"text\": \"步骤3\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [719, 240, 927, 352]\n    },\n    {\n      \"id\": \"N6\",\n      \"text\": \"结束\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [940, 199, 1059, 411]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N3\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N4\",\n      \"to\": \"N5\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N5\",\n      \"to\": \"N6\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "流程图",
+          "shape": "rectangle",
+          "bbox": [
+            56,
+            47,
+            289,
+            543
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "开始",
+          "shape": "rectangle",
+          "bbox": [
+            325,
+            56,
+            573,
+            158
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "步骤1",
+          "shape": "rectangle",
+          "bbox": [
+            325,
+            240,
+            573,
+            352
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "步骤2",
+          "shape": "rectangle",
+          "bbox": [
+            325,
+            435,
+            573,
+            579
+          ]
+        },
+        {
+          "id": "N5",
+          "text": "步骤3",
+          "shape": "rectangle",
+          "bbox": [
+            719,
+            240,
+            927,
+            352
+          ]
+        },
+        {
+          "id": "N6",
+          "text": "结束",
+          "shape": "rectangle",
+          "bbox": [
+            940,
+            199,
+            1059,
+            411
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N4",
+          "to": "N5",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N5",
+          "to": "N6",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1212_0124.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"业务层\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [264, 157, 408, 229]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"微商直播程序\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [264, 229, 408, 299]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"网络模块\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [264, 299, 408, 369]\n    },\n    {\n      \"id\": \"N4\",\n      \"text\": \"转发导航\",\n      \"shape\": \"rectangle\",\n      \"bbox\": [264, 369, 408, 439]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N1\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N1\",\n      \"to\": \"N4\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "业务层",
+          "shape": "rectangle",
+          "bbox": [
+            264,
+            157,
+            408,
+            229
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "微商直播程序",
+          "shape": "rectangle",
+          "bbox": [
+            264,
+            229,
+            408,
+            299
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "网络模块",
+          "shape": "rectangle",
+          "bbox": [
+            264,
+            299,
+            408,
+            369
+          ]
+        },
+        {
+          "id": "N4",
+          "text": "转发导航",
+          "shape": "rectangle",
+          "bbox": [
+            264,
+            369,
+            408,
+            439
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N1",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N1",
+          "to": "N4",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  },
+  {
+    "image_name": "1218_0053.jpg",
+    "raw_output": "```json\n{\n  \"diagram_type\": \"mindmap or flowchart\",\n  \"nodes\": [\n    {\n      \"id\": \"N1\",\n      \"text\": \"A\",\n      \"shape\": \"triangle\",\n      \"bbox\": [469, 117, 589, 227]\n    },\n    {\n      \"id\": \"N2\",\n      \"text\": \"β\",\n      \"shape\": \"triangle\",\n      \"bbox\": [469, 227, 589, 337]\n    },\n    {\n      \"id\": \"N3\",\n      \"text\": \"D\",\n      \"shape\": \"circle\",\n      \"bbox\": [469, 337, 600, 447]\n    }\n  ],\n  \"edges\": [\n    {\n      \"from\": \"N1\",\n      \"to\": \"N2\",\n      \"directed\": true,\n      \"label\": \"\"\n    },\n    {\n      \"from\": \"N2\",\n      \"to\": \"N3\",\n      \"directed\": true,\n      \"label\": \"\"\n    }\n  ]\n}\n```",
+    "parsed_output": {
+      "diagram_type": "mindmap or flowchart",
+      "nodes": [
+        {
+          "id": "N1",
+          "text": "A",
+          "shape": "triangle",
+          "bbox": [
+            469,
+            117,
+            589,
+            227
+          ]
+        },
+        {
+          "id": "N2",
+          "text": "β",
+          "shape": "triangle",
+          "bbox": [
+            469,
+            227,
+            589,
+            337
+          ]
+        },
+        {
+          "id": "N3",
+          "text": "D",
+          "shape": "circle",
+          "bbox": [
+            469,
+            337,
+            600,
+            447
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "directed": true,
+          "label": ""
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "directed": true,
+          "label": ""
+        }
+      ]
+    },
+    "json_ok": true
+  }
+]

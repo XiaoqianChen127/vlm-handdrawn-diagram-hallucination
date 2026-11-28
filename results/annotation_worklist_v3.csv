@@ -1,0 +1,229 @@
+image_name,node_id,model_text,tier,best_iou,shape_reference,category,image_path,pred_bbox,human_correct,error_type,second_pass
+1225_0055.jpg,N1,刻刀,A_iou>=0.5,0.772,# TO,TEXT_MISMATCH,/content/data/hdflowmind/validation/images/1225_0055.jpg,0.1904;0.5729;0.4395;0.8279,0,wrong_char,0
+1225_0055.jpg,N2,Miki,A_iou>=0.5,0.855,Micki .,TEXT_MISMATCH,/content/data/hdflowmind/validation/images/1225_0055.jpg,0.5840;0.5348;0.7793;0.7135,1,,1
+1212_0330.jpg,N1,数据,D_weak_overlap,0.239,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1212_0330.jpg,0.3229;0.0273;0.7007;0.2354,1,,0
+1212_0330.jpg,N2,y=9?,C_centre_ok,0.196,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1212_0330.jpg,0.3229;0.2354;0.7007;0.4180,1,,1
+1212_0330.jpg,N3,Y,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/validation/images/1212_0330.jpg,0.6458;0.2354;0.8510;0.3691,1,,1
+1212_0330.jpg,N4,X=7,D_weak_overlap,0.115,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1212_0330.jpg,0.6458;0.3691;0.8510;0.5410,1,,1
+1212_0330.jpg,N5,X=9,D_weak_overlap,0.173,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1212_0330.jpg,0.3229;0.5410;0.7007;0.7129,1,,1
+1212_0330.jpg,N6,X=32,C_centre_ok,0.194,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1212_0330.jpg,0.3229;0.7129;0.7007;0.8848,1,,1
+1212_0330.jpg,N7,内存,E_unsupported,0.075,,FABRICATION_candidate,/content/data/hdflowmind/validation/images/1212_0330.jpg,0.3229;0.8848;0.7007;1.0566,1,,1
+1212_0330.jpg,N8,外存,E_unsupported,0.021,,FABRICATION_candidate,/content/data/hdflowmind/validation/images/1212_0330.jpg,0.7007;0.8848;1.0915;1.0566,1,,1
+1212_0330.jpg,N9,Cash.,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/validation/images/1212_0330.jpg,0.7007;1.0566;1.0915;1.2285,1,,1
+1212_0330.jpg,N10,Y,D_weak_overlap,0.103,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1212_0330.jpg,0.6458;0.8848;0.8510;1.0566,1,,1
+1212_0330.jpg,N11,X=7?,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/validation/images/1212_0330.jpg,0.3229;1.0566;0.7007;1.2285,1,,1
+1212_0330.jpg,N12,Z=Y,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/validation/images/1212_0330.jpg,0.3229;1.2285;0.7007;1.4004,1,,1
+1212_0330.jpg,N13,天空,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/validation/images/1212_0330.jpg,0.7007;1.2285;1.0915;1.4004,1,,1
+1228_0034.jpg,N1,exact handwritten text,A_iou>=0.5,0.512,,PLACEHOLDER_ECHO,/content/data/hdflowmind/validation/images/1228_0034.jpg,0.3333;0.0469;0.7773;0.2422,0,template_echo,1
+1228_0034.jpg,N2,O,C_centre_ok,0.108,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1228_0034.jpg,0.1497;0.3027;0.8789;0.7090,0,fabricated,0
+0116_0009.jpg,N1,测试,A_iou>=0.5,0.959,""" Refret .",TEXT_MISMATCH,/content/data/hdflowmind/validation/images/0116_0009.jpg,0.1445;0.0556;0.7607;0.3135,1,,1
+0116_0009.jpg,N2,,A_iou>=0.5,0.512,,PLACEHOLDER_ECHO,/content/data/hdflowmind/validation/images/0116_0009.jpg,0.7373;0.1776;0.9434;0.6210,0,template_echo,1
+1222_0037.jpg,N1,A,D_weak_overlap,0.274,,NEEDS_EYES,/content/data/hdflowmind/train/images/1222_0037.jpg,0.3906;0.1487;0.5859;0.3130,1,,1
+1222_0037.jpg,N2,B,E_unsupported,0.061,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1222_0037.jpg,0.4639;0.3130;0.5859;0.4382,1,,1
+1222_0037.jpg,N3,C,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1222_0037.jpg,0.4053;0.5008;0.4980;0.6416,1,,1
+1222_0037.jpg,N4,D,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1222_0037.jpg,0.6250;0.5008;0.7178;0.6416,1,,1
+1212_0253.jpg,N1,一,D_weak_overlap,0.276,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0253.jpg,0.1924;0.0908;0.4160;0.2034,1,,0
+1212_0253.jpg,N2,=,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1212_0253.jpg,0.1924;0.2034;0.4160;0.2973,0,fabricated,0
+1212_0253.jpg,N3,二,C_centre_ok,0.244,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0253.jpg,0.4824;0.0908;0.7314;0.2034,0,wrong_char,0
+1212_0253.jpg,N4,=,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1212_0253.jpg,0.4824;0.2034;0.7314;0.2973,0,fabricated,0
+1212_0253.jpg,N5,三,D_weak_overlap,0.251,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0253.jpg,0.7002;0.0908;0.8438;0.2034,0,wrong_char,0
+1212_0253.jpg,N6,=,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1212_0253.jpg,0.7002;0.2034;0.8438;0.2973,0,fabricated,0
+1212_0253.jpg,N7,四,C_centre_ok,0.137,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0253.jpg,0.2920;0.3333;0.5742;0.5102,0,wrong_char,0
+1212_0253.jpg,N8,五,D_weak_overlap,0.195,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0253.jpg,0.2920;0.5102;0.5742;0.7199,0,fabricated,0
+1212_0253.jpg,N9,六,C_centre_ok,0.199,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0253.jpg,0.5742;0.3333;0.7988;0.5102,0,fabricated,0
+1212_0253.jpg,N10,七,D_weak_overlap,0.18,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0253.jpg,0.5742;0.5102;0.7988;0.7199,0,fabricated,0
+1212_0253.jpg,N11,八,E_unsupported,0.012,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1212_0253.jpg,0.7988;0.3333;0.9248;0.5102,0,fabricated,0
+1212_0253.jpg,N12,九,E_unsupported,0.012,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1212_0253.jpg,0.7988;0.5102;0.9248;0.7199,0,fabricated,0
+1229_0013.jpg,N1,exact handwritten text,B_iou_0.3-0.5,0.389,are ),PLACEHOLDER_ECHO,/content/data/hdflowmind/test/images/1229_0013.jpg,0.0729;0.0771;0.6250;0.2725,0,template_echo,0
+1229_0013.jpg,N2,two,D_weak_overlap,0.221,,NEEDS_EYES,/content/data/hdflowmind/test/images/1229_0013.jpg,0.0729;0.3672;0.6250;0.5645,0,wrong_char,0
+1229_0013.jpg,N3,three,B_iou_0.3-0.5,0.364,onvey .,TEXT_MISMATCH,/content/data/hdflowmind/test/images/1229_0013.jpg,0.0729;0.5645;0.6250;0.7793,1,,1
+0126_0016.jpg,N1,ready?,A_iou>=0.5,0.741,recidy ? ',TEXT_MISMATCH,/content/data/hdflowmind/validation/images/0126_0016.jpg,0.1263;0.0664;0.3190;0.1670,1,,1
+0126_0016.jpg,N2,Go!,A_iou>=0.5,0.88,Go !,TEXT_AGREE,/content/data/hdflowmind/validation/images/0126_0016.jpg,0.3229;0.0664;0.5339;0.1494,1,,1
+0126_0016.jpg,N3,P+U,A_iou>=0.5,0.514,Thu,TEXT_MISMATCH,/content/data/hdflowmind/validation/images/0126_0016.jpg,0.2461;0.1836;0.4870;0.3643,0,wrong_char,0
+0126_0016.jpg,N4,XDU,B_iou_0.3-0.5,0.497,xdu .,TEXT_AGREE,/content/data/hdflowmind/validation/images/0126_0016.jpg,0.2591;0.3672;0.4857;0.5586,1,,1
+0126_0016.jpg,N5,PU,B_iou_0.3-0.5,0.39,pu,TEXT_AGREE,/content/data/hdflowmind/validation/images/0126_0016.jpg,0.2604;0.5430;0.4974;0.7520,1,,1
+1212_0318.jpg,N1,数据,A_iou>=0.5,0.873,# # # # # # # # #,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0318.jpg,0.1623;0.0244;0.3495;0.1074,1,,1
+1212_0318.jpg,N2,"x=1,y=2",A_iou>=0.5,0.754,x # Y-2 .,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0318.jpg,0.1623;0.1250;0.3495;0.2080,1,,1
+1212_0318.jpg,N3,"z=7,z=7",A_iou>=0.5,0.653,"2-9 , 2-7 .",TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0318.jpg,0.1623;0.2256;0.3495;0.3086,1,,1
+1212_0318.jpg,N4,"x=7,No",A_iou>=0.5,0.565,"XF7 , No .",TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0318.jpg,0.3835;0.3223;0.5707;0.4043,1,,1
+1212_0318.jpg,N5,"x=9,y=x",A_iou>=0.5,0.765,x4.4-X,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0318.jpg,0.3835;0.4180;0.5707;0.5000,1,,1
+1212_0318.jpg,N6,77983,A_iou>=0.5,0.876,77983 .,TEXT_AGREE,/content/data/hdflowmind/train/images/1212_0318.jpg,0.6518;0.5537;0.8495;0.6357,1,,1
+1212_0318.jpg,N7,z=x+y,A_iou>=0.5,0.511,zixey .,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0318.jpg,0.6518;0.6494;0.8495;0.7305,0,wrong_char,0
+1212_0318.jpg,N8,结束,A_iou>=0.5,0.5,13 #,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0318.jpg,0.6832;0.7305;0.8796;0.8906,1,,1
+1212_0364.jpg,N1,自然选择,A_iou>=0.5,0.704,0 0,TEXT_MISMATCH,/content/data/hdflowmind/test/images/1212_0364.jpg,0.1758;0.1113;0.2812;0.3779,1,,1
+1212_0364.jpg,N2,进化计算,B_iou_0.3-0.5,0.348,efforts .,TEXT_MISMATCH,/content/data/hdflowmind/test/images/1212_0364.jpg,0.4674;0.1113;0.7799;0.3779,1,,1
+1212_0364.jpg,N3,爬山算法,B_iou_0.3-0.5,0.373,OK kit .,TEXT_MISMATCH,/content/data/hdflowmind/test/images/1212_0364.jpg,0.4674;0.3691;0.8060;0.4395,0,wrong_char,0
+1212_0364.jpg,N4,全局最优,C_centre_ok,0.295,,NEEDS_EYES,/content/data/hdflowmind/test/images/1212_0364.jpg,0.4674;0.4590;0.8060;0.6172,1,,1
+1212_0364.jpg,N5,是否?,B_iou_0.3-0.5,0.413,0.4.7,TEXT_MISMATCH,/content/data/hdflowmind/test/images/1212_0364.jpg,0.4674;0.6562;0.8060;0.8145,0,wrong_char,0
+1212_0364.jpg,N6,是,E_unsupported,0.011,,FABRICATION_candidate,/content/data/hdflowmind/test/images/1212_0364.jpg,0.4674;0.8545;0.8060;0.9248,0,fabricated,0
+1212_0364.jpg,N7,否,C_centre_ok,0.0,,NEEDS_EYES,/content/data/hdflowmind/test/images/1212_0364.jpg,0.4674;0.6904;0.8060;0.8145,0,fabricated,0
+1220_0116.jpg,N1,a,D_weak_overlap,0.299,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1220_0116.jpg,0.3320;0.2191;0.5059;0.5305,1,,1
+1220_0116.jpg,N2,b,D_weak_overlap,0.142,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1220_0116.jpg,0.5537;0.5305;0.7178;0.7011,1,,1
+1220_0116.jpg,N3,c,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/validation/images/1220_0116.jpg,0.6475;0.2113;0.8115;0.3850,1,,1
+1212_0222.jpg,N1,PBL组,D_weak_overlap,0.249,,NEEDS_EYES,/content/data/hdflowmind/test/images/1212_0222.jpg,0.1895;0.3629;0.3672;0.5260,1,,1
+1212_0222.jpg,N2,班级,D_weak_overlap,0.145,,NEEDS_EYES,/content/data/hdflowmind/test/images/1212_0222.jpg,0.5107;0.1575;0.6719;0.3305,0,wrong_char,0
+1212_0222.jpg,N3,小组,D_weak_overlap,0.206,,NEEDS_EYES,/content/data/hdflowmind/test/images/1212_0222.jpg,0.7852;0.2124;0.9492;0.3882,0,wrong_char,0
+1212_0222.jpg,N4,区别,D_weak_overlap,0.123,,NEEDS_EYES,/content/data/hdflowmind/test/images/1212_0222.jpg,0.3711;0.3629;0.5107;0.5260,0,wrong_char,0
+1212_0222.jpg,N5,足夸到王,D_weak_overlap,0.212,,NEEDS_EYES,/content/data/hdflowmind/test/images/1212_0222.jpg,0.5107;0.4388;0.6719;0.6132,0,wrong_char,0
+1212_0222.jpg,N6,老师,D_weak_overlap,0.112,,NEEDS_EYES,/content/data/hdflowmind/test/images/1212_0222.jpg,0.5107;0.5345;0.6719;0.7089,1,,1
+1212_0222.jpg,N7,教学,D_weak_overlap,0.127,,NEEDS_EYES,/content/data/hdflowmind/test/images/1212_0222.jpg,0.1895;0.5626;0.3672;0.7356,1,,1
+1212_0379.jpg,N1,exact handwritten text,A_iou>=0.5,0.671,next,PLACEHOLDER_ECHO,/content/data/hdflowmind/test/images/1212_0379.jpg,0.2295;0.1534;0.3965;0.3599,0,template_echo,0
+1212_0379.jpg,N2,n,A_iou>=0.5,0.793,,NEEDS_EYES,/content/data/hdflowmind/test/images/1212_0379.jpg,0.2295;0.3756;0.3965;0.4961,0,fabricated,0
+1212_0379.jpg,N3,a,B_iou_0.3-0.5,0.322,a b .,TEXT_MISMATCH,/content/data/hdflowmind/test/images/1212_0379.jpg,0.4707;0.4977;0.7168;0.7136,1,,1
+1212_0379.jpg,N4,c,B_iou_0.3-0.5,0.304,4,TEXT_MISMATCH,/content/data/hdflowmind/test/images/1212_0379.jpg,0.4961;0.6886;0.6113;0.8435,1,,1
+1212_0246.jpg,N1,exact handwritten text,A_iou>=0.5,0.728,Hahn .,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1212_0246.jpg,0.1328;0.2473;0.2412;0.3897,0,template_echo,0
+1212_0246.jpg,N2,exact handwritten text,A_iou>=0.5,0.563,5f- 7/8,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1212_0246.jpg,0.2812;0.2473;0.3906;0.3897,0,template_echo,0
+1212_0246.jpg,N3,exact handwritten text,B_iou_0.3-0.5,0.452,# 7.8,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1212_0246.jpg,0.4316;0.2473;0.5410;0.3897,0,template_echo,0
+1212_0246.jpg,N4,exact handwritten text,B_iou_0.3-0.5,0.383,x( -17 .,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1212_0246.jpg,0.5820;0.2473;0.6914;0.3897,0,template_echo,0
+1212_0246.jpg,N5,exact handwritten text,D_weak_overlap,0.117,,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1212_0246.jpg,0.7324;0.4382;0.8779;0.5962,0,template_echo,0
+1212_0324.jpg,N1,吃饭,D_weak_overlap,0.239,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0324.jpg,0.1602;0.1269;0.3662;0.3938,1,,1
+1212_0324.jpg,N2,不吃饭,E_unsupported,0.06,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1212_0324.jpg,0.1602;0.3938;0.3662;0.5389,0,wrong_char,0
+1212_0324.jpg,N3,打人,B_iou_0.3-0.5,0.348,to 62 .,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0324.jpg,0.4199;0.1269;0.5654;0.3938,0,wrong_char,0
+1212_0324.jpg,N4,有仇,E_unsupported,0.003,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1212_0324.jpg,0.4199;0.3938;0.5654;0.5389,0,fabricated,0
+1212_0324.jpg,N5,天敌,D_weak_overlap,0.28,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0324.jpg,0.6191;0.1269;0.8262;0.3938,1,,1
+1212_0324.jpg,N6,无敌,E_unsupported,0.069,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1212_0324.jpg,0.6191;0.3938;0.8262;0.5389,0,wrong_char,0
+1212_0324.jpg,N7,无手,D_weak_overlap,0.229,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0324.jpg,0.2803;0.5181;0.5449;0.7733,0,wrong_char,0
+1212_0324.jpg,N8,这些人都不,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1212_0324.jpg,0.2803;0.7733;0.5449;0.9184,0,wrong_char,0
+1212_0324.jpg,N9,饿了,B_iou_0.3-0.5,0.422,Fatterian !,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0324.jpg,0.5850;0.5181;0.7568;0.7733,0,fabricated,0
+1212_0324.jpg,N10,生硬之法。,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1212_0324.jpg,0.5850;0.7733;0.7568;0.9184,0,fabricated,0
+1218_0007.jpg,N1,利用,A_iou>=0.5,0.897,sul A,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1218_0007.jpg,0.1426;0.1667;0.3857;0.4128,1,,1
+1218_0007.jpg,N2,弃用,A_iou>=0.5,0.854,6 17 ) .,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1218_0007.jpg,0.5596;0.1667;0.8027;0.4128,1,,0
+1218_0007.jpg,N3,结果,D_weak_overlap,0.252,,NEEDS_EYES,/content/data/hdflowmind/train/images/1218_0007.jpg,0.2822;0.4505;0.6846;0.7487,1,,1
+1217_0066.jpg,N1,NLP,A_iou>=0.5,0.941,nLP .,TEXT_AGREE,/content/data/hdflowmind/test/images/1217_0066.jpg,0.2969;0.0780;0.7910;0.3685,1,,1
+1217_0066.jpg,N2,chatGPT,A_iou>=0.5,0.952,chatGPT,TEXT_AGREE,/content/data/hdflowmind/test/images/1217_0066.jpg,0.0186;0.6411;0.3818;0.9652,1,,1
+1217_0066.jpg,N3,OpenAI,A_iou>=0.5,0.86,openAI,TEXT_AGREE,/content/data/hdflowmind/test/images/1217_0066.jpg,0.4395;0.5738;0.6914;0.8343,1,,1
+1217_0066.jpg,N4,alphaTP3,B_iou_0.3-0.5,0.41,ATP #,TEXT_MISMATCH,/content/data/hdflowmind/test/images/1217_0066.jpg,0.6758;0.3529;0.9336;0.8547,0,wrong_char,0
+1229_0055.jpg,N1,A,A_iou>=0.5,0.65,a,TEXT_AGREE,/content/data/hdflowmind/train/images/1229_0055.jpg,0.4184;0.1419;0.5239;0.2956,1,,1
+1229_0055.jpg,N2,B,D_weak_overlap,0.116,,NEEDS_EYES,/content/data/hdflowmind/train/images/1229_0055.jpg,0.3392;0.3229;0.4448;0.4688,1,,1
+1229_0055.jpg,N3,C,D_weak_overlap,0.277,,NEEDS_EYES,/content/data/hdflowmind/train/images/1229_0055.jpg,0.2375;0.3229;0.3509;0.4688,1,,1
+1229_0055.jpg,N4,D,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1229_0055.jpg,0.6647;0.3099;0.8016;0.4661,1,,1
+1229_0055.jpg,N5,E,B_iou_0.3-0.5,0.391,te,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1229_0055.jpg,0.3803;0.5143;0.4858;0.6810,1,,1
+1229_0055.jpg,N6,F,B_iou_0.3-0.5,0.442,ff .,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1229_0055.jpg,0.5073;0.5143;0.6139;0.6810,1,,1
+1229_0055.jpg,N7,G,A_iou>=0.5,0.749,by,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1229_0055.jpg,0.4350;0.6615;0.4907;0.8255,1,,1
+1212_0240.jpg,N1,exact handwritten text,A_iou>=0.5,0.807,,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1212_0240.jpg,0.1992;0.2754;0.3174;0.5290,0,template_echo,1
+1212_0240.jpg,N2,exact handwritten text,B_iou_0.3-0.5,0.351,,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1212_0240.jpg,0.3936;0.3271;0.5215;0.5290,0,template_echo,1
+1212_0240.jpg,N3,exact handwritten text,A_iou>=0.5,0.835,,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1212_0240.jpg,0.6113;0.2081;0.7725;0.4757,0,template_echo,1
+1212_0240.jpg,N4,exact handwritten text,A_iou>=0.5,0.865,,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1212_0240.jpg,0.4180;0.5540;0.5938;0.6667,0,template_echo,1
+1228_0011.jpg,N1,exact handwritten text,C_centre_ok,0.265,,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1228_0011.jpg,0.1406;0.1611;0.6471;0.4883,0,template_echo,1
+1228_0011.jpg,N2,triangle,D_weak_overlap,0.185,,NEEDS_EYES,/content/data/hdflowmind/train/images/1228_0011.jpg,0.2135;0.5195;0.6471;0.7588,0,fabricated,0
+1222_0019.jpg,N1,WeChat,A_iou>=0.5,0.617,whechaty,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1222_0019.jpg,0.2393;0.2188;0.6514;0.3242,1,,1
+1222_0019.jpg,N2,QQ,B_iou_0.3-0.5,0.413,tin .,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1222_0019.jpg,0.2393;0.4141;0.6514;0.5208,1,,1
+1222_0019.jpg,N3,Facebook,E_unsupported,0.094,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1222_0019.jpg,0.2393;0.5990;0.6514;0.7057,1,,1
+1218_0070.jpg,N1,A,A_iou>=0.5,0.797,a,TEXT_AGREE,/content/data/hdflowmind/train/images/1218_0070.jpg,0.4053;0.2801;0.6328;0.5603,1,,1
+1218_0070.jpg,N2,B,B_iou_0.3-0.5,0.422,13,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1218_0070.jpg,0.4053;0.6495;0.5352;0.8717,1,,1
+1218_0070.jpg,N3,C,C_centre_ok,0.282,,NEEDS_EYES,/content/data/hdflowmind/train/images/1218_0070.jpg,0.5664;0.6495;0.6768;0.8717,1,,1
+0119_0001.jpg,N1,exact handwritten text,E_unsupported,0.064,,PLACEHOLDER_ECHO,/content/data/hdflowmind/test/images/0119_0001.jpg,0.0439;0.0354;0.8867;0.9518,0,template_echo,1
+1223_0026.jpg,N1,车,A_iou>=0.5,0.843,6f,TEXT_MISMATCH,/content/data/hdflowmind/validation/images/1223_0026.jpg,0.4213;0.0547;0.6396;0.2061,1,,1
+1223_0026.jpg,N2,离合器,D_weak_overlap,0.193,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1223_0026.jpg,0.0169;0.3203;0.2741;0.7520,0,wrong_char,0
+1223_0026.jpg,N3,刹车,B_iou_0.3-0.5,0.451,fly .,TEXT_MISMATCH,/content/data/hdflowmind/validation/images/1223_0026.jpg,0.4264;0.5205;0.6091;0.8057,1,,1
+1223_0026.jpg,N4,油门,C_centre_ok,0.285,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1223_0026.jpg,0.7733;0.3418;1.0305;0.7344,1,,1
+1220_0065.jpg,N1,艺术,B_iou_0.3-0.5,0.467,Exit,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1220_0065.jpg,0.3398;0.2194;0.4854;0.3685,1,,1
+1220_0065.jpg,N2,灵感,B_iou_0.3-0.5,0.383,gisk,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1220_0065.jpg,0.6318;0.1491;0.7891;0.2996,1,,1
+1220_0065.jpg,N3,人工智能,D_weak_overlap,0.241,,NEEDS_EYES,/content/data/hdflowmind/train/images/1220_0065.jpg,0.3398;0.4473;0.4883;0.5963,1,,1
+1220_0065.jpg,N4,大车跑!,B_iou_0.3-0.5,0.345,( # #,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1220_0065.jpg,0.6318;0.4473;0.7891;0.5963,1,,1
+1217_0030.jpg,N1,exact handwritten text,B_iou_0.3-0.5,0.418,,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1217_0030.jpg,0.4561;0.1800;0.5664;0.3756,0,template_echo,1
+1217_0030.jpg,N2,exact handwritten text,B_iou_0.3-0.5,0.461,,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1217_0030.jpg,0.3945;0.4617;0.5420;0.5978,0,template_echo,1
+1217_0030.jpg,N3,exact handwritten text,A_iou>=0.5,0.818,,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1217_0030.jpg,0.4961;0.6761;0.5820;0.7856,0,template_echo,1
+1220_0050.jpg,N1,exact handwritten text,E_unsupported,0.068,,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1220_0050.jpg,0.0000;0.0000;1.0107;0.9844,0,template_echo,1
+1229_0048.jpg,N1,A,A_iou>=0.5,0.501,a,TEXT_AGREE,/content/data/hdflowmind/train/images/1229_0048.jpg,0.2405;0.0911;0.3275;0.3646,1,,1
+1229_0048.jpg,N2,B,C_centre_ok,0.276,,NEEDS_EYES,/content/data/hdflowmind/train/images/1229_0048.jpg,0.2405;0.4023;0.3275;0.5208,1,,1
+1229_0048.jpg,N3,C,B_iou_0.3-0.5,0.472,c.,TEXT_AGREE,/content/data/hdflowmind/train/images/1229_0048.jpg,0.3324;0.1667;0.4389;0.6146,0,wrong_char,1
+1229_0048.jpg,N4,D,B_iou_0.3-0.5,0.338,e,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1229_0048.jpg,0.4438;0.1667;0.5308;0.4987,0,wrong_char,1
+1229_0048.jpg,N5,E,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1229_0048.jpg,0.5455;0.0885;0.6325;0.4987,0,fabricated,1
+1229_0048.jpg,N6,F,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1229_0048.jpg,0.5455;0.4023;0.6325;0.5208,0,fabricated,1
+1212_0377.jpg,N1,B,A_iou>=0.5,0.794,b .,TEXT_AGREE,/content/data/hdflowmind/train/images/1212_0377.jpg,0.3105;0.2488;0.4512;0.3709,1,,1
+1212_0377.jpg,N2,->,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1212_0377.jpg,0.4512;0.2786;0.5117;0.3286,1,,1
+1212_0377.jpg,N3,C,A_iou>=0.5,0.764,c.c.,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0377.jpg,0.5322;0.2520;0.6670;0.3756,1,,1
+1212_0377.jpg,N4,A,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1212_0377.jpg,0.3105;0.3662;0.4512;0.4930,0,wrong_char,1
+1212_0377.jpg,N5,E,A_iou>=0.5,0.79,e,TEXT_AGREE,/content/data/hdflowmind/train/images/1212_0377.jpg,0.5322;0.4789;0.6670;0.6526,1,,1
+1212_0377.jpg,N6,FncI,B_iou_0.3-0.5,0.48,End,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0377.jpg,0.6445;0.6416;0.7969;0.8623,0,wrong_char,0
+1218_0044.jpg,N1,A,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/validation/images/1218_0044.jpg,0.4248;0.1518;0.5723;0.3584,1,,1
+1218_0044.jpg,N2,B,D_weak_overlap,0.215,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1218_0044.jpg,0.3203;0.3349;0.4678;0.5399,1,,1
+1218_0044.jpg,N3,C,A_iou>=0.5,0.557,n.,TEXT_MISMATCH,/content/data/hdflowmind/validation/images/1218_0044.jpg,0.5859;0.2958;0.7031;0.4992,1,,1
+1218_0044.jpg,N4,D,B_iou_0.3-0.5,0.425,b .,TEXT_MISMATCH,/content/data/hdflowmind/validation/images/1218_0044.jpg,0.4150;0.4914;0.5576;0.6964,1,,1
+1218_0044.jpg,N5,E,C_centre_ok,0.19,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1218_0044.jpg,0.3760;0.6541;0.5449;0.8607,1,,1
+1220_0067.jpg,N1,八个W,A_iou>=0.5,0.791,""" TWY",TEXT_MISMATCH,/content/data/hdflowmind/test/images/1220_0067.jpg,0.4248;0.2082;0.5879;0.3924,1,,1
+1220_0067.jpg,N2,压得撑,B_iou_0.3-0.5,0.392,ting life .,TEXT_MISMATCH,/content/data/hdflowmind/test/images/1220_0067.jpg,0.2900;0.4473;0.4521;0.6414,0,wrong_char,0
+1220_0067.jpg,N3,天动来,B_iou_0.3-0.5,0.476,East,TEXT_MISMATCH,/content/data/hdflowmind/test/images/1220_0067.jpg,0.4141;0.4880;0.5840;0.6864,0,wrong_char,0
+1220_0067.jpg,N4,右药新,C_centre_ok,0.22,,NEEDS_EYES,/content/data/hdflowmind/test/images/1220_0067.jpg,0.6387;0.4529;0.8018;0.6470,1,,1
+1212_0106.jpg,N1,开始,A_iou>=0.5,0.825,# Yes,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0106.jpg,0.3994;0.0914;0.5732;0.2011,1,,1
+1212_0106.jpg,N2,赋值,B_iou_0.3-0.5,0.325,RET ID .,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0106.jpg,0.3994;0.2011;0.5732;0.3108,1,,1
+1212_0106.jpg,N3,真假,E_unsupported,0.087,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1212_0106.jpg,0.3994;0.3108;0.5732;0.4219,0,fabricated,0
+1212_0106.jpg,N4,真,A_iou>=0.5,0.512,kept .,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0106.jpg,0.3994;0.4219;0.5732;0.5316,1,,1
+1212_0106.jpg,N5,代码块,E_unsupported,0.036,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1212_0106.jpg,0.3994;0.5316;0.5732;0.6414,1,,1
+1212_0106.jpg,N6,假,B_iou_0.3-0.5,0.49,"""E 55IR .",TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0106.jpg,0.3994;0.6414;0.5732;0.7511,0,fabricated,1
+1212_0106.jpg,N7,结束,D_weak_overlap,0.275,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0106.jpg,0.3994;0.7511;0.5732;0.8608,1,,1
+1212_0355.jpg,N1,压电源变换器,A_iou>=0.5,0.879,sisters,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0355.jpg,0.1018;0.1797;0.2076;0.5723,0,wrong_char,0
+1212_0355.jpg,N2,1,B_iou_0.3-0.5,0.457,1 .,TEXT_AGREE,/content/data/hdflowmind/train/images/1212_0355.jpg,0.2219;0.1797;0.4452;0.2676,1,,1
+1212_0355.jpg,N3,2,D_weak_overlap,0.271,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0355.jpg,0.2219;0.2676;0.4452;0.3555,1,,1
+1212_0355.jpg,N4,3,D_weak_overlap,0.221,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0355.jpg,0.2219;0.3555;0.4452;0.4434,1,,1
+1212_0355.jpg,N5,4,D_weak_overlap,0.232,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0355.jpg,0.2219;0.4434;0.4452;0.5312,1,,1
+1212_0355.jpg,N6,5,D_weak_overlap,0.186,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0355.jpg,0.2219;0.5312;0.4452;0.6191,1,,1
+1212_0355.jpg,N7,A,B_iou_0.3-0.5,0.467,A,TEXT_AGREE,/content/data/hdflowmind/train/images/1212_0355.jpg,0.5992;0.2373;0.8198;0.3252,1,,1
+1212_0355.jpg,N8,B,B_iou_0.3-0.5,0.42,13,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0355.jpg,0.5992;0.3252;0.8198;0.4121,1,,1
+1212_0355.jpg,N9,C,B_iou_0.3-0.5,0.456,C.,TEXT_AGREE,/content/data/hdflowmind/train/images/1212_0355.jpg,0.5992;0.4121;0.8198;0.5000,1,,1
+1212_0355.jpg,N10,D,A_iou>=0.5,0.839,s #,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0355.jpg,0.8342;0.2373;0.9399;0.4834,0,wrong_char,0
+1229_0017.jpg,N1,exact handwritten text,B_iou_0.3-0.5,0.443,,PLACEHOLDER_ECHO,/content/data/hdflowmind/validation/images/1229_0017.jpg,0.2057;0.0947;0.6055;0.5342,0,template_echo,1
+1229_0017.jpg,N2,circle,A_iou>=0.5,0.741,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1229_0017.jpg,0.2396;0.5674;0.6055;0.7812,0,fabricated,0
+1229_0037.jpg,N1,four,B_iou_0.3-0.5,0.469,four .,TEXT_AGREE,/content/data/hdflowmind/validation/images/1229_0037.jpg,0.1309;0.3477;0.3076;0.4792,1,,1
+1229_0037.jpg,N2,stage,A_iou>=0.5,0.732,scaying .,TEXT_MISMATCH,/content/data/hdflowmind/validation/images/1229_0037.jpg,0.3408;0.3477;0.5176;0.5833,1,,1
+1229_0037.jpg,N3,one,A_iou>=0.5,0.633,one,TEXT_AGREE,/content/data/hdflowmind/validation/images/1229_0037.jpg,0.6377;0.2070;0.7803;0.3125,1,,1
+1229_0037.jpg,N4,two,A_iou>=0.5,0.753,try .,TEXT_MISMATCH,/content/data/hdflowmind/validation/images/1229_0037.jpg,0.5859;0.4922;0.7549;0.6302,1,,1
+1229_0037.jpg,N5,three,A_iou>=0.5,0.749,chrax,TEXT_MISMATCH,/content/data/hdflowmind/validation/images/1229_0037.jpg,0.1309;0.5651;0.3076;0.6875,1,,1
+1223_0004.jpg,N1,Fucidin Cream,A_iou>=0.5,0.962,Lucid in Crelam .,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1223_0004.jpg,0.2190;0.0707;0.7214;0.3036,1,,1
+1223_0004.jpg,N2,C31H48O6,A_iou>=0.5,0.661,C31 Healey,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1223_0004.jpg,0.0411;0.5201;0.3715;0.9293,1,,1
+1223_0004.jpg,N3,Laboratories,A_iou>=0.5,0.637,Laboratories .,TEXT_AGREE,/content/data/hdflowmind/train/images/1223_0004.jpg,0.5601;0.5201;0.9052;0.8553,1,,1
+1212_0161.jpg,N1,01,B_iou_0.3-0.5,0.362,0 1 .,TEXT_AGREE,/content/data/hdflowmind/train/images/1212_0161.jpg,0.1826;0.2757;0.3369;0.4684,1,,1
+1212_0161.jpg,N2,02,A_iou>=0.5,0.744,02,TEXT_AGREE,/content/data/hdflowmind/train/images/1212_0161.jpg,0.3711;0.3066;0.4746;0.4613,1,,1
+1212_0161.jpg,N3,03,B_iou_0.3-0.5,0.38,0.3 .,TEXT_AGREE,/content/data/hdflowmind/train/images/1212_0161.jpg,0.5684;0.2686;0.6846;0.4501,1,,1
+1212_0161.jpg,N4,04,A_iou>=0.5,0.679,oy,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0161.jpg,0.7490;0.3066;0.8359;0.4571,1,,1
+1218_0065.jpg,N1,p,B_iou_0.3-0.5,0.443,f ?,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1218_0065.jpg,0.4453;0.2786;0.5264;0.4085,0,wrong_char,0
+1218_0065.jpg,N2,c,B_iou_0.3-0.5,0.483,l,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1218_0065.jpg,0.5605;0.2786;0.6416;0.4085,1,,1
+1218_0065.jpg,N3,θ,E_unsupported,0.055,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1218_0065.jpg,0.4453;0.6322;0.5264;0.7621,0,fabricated,0
+1218_0065.jpg,N4,δ,E_unsupported,0.024,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1218_0065.jpg,0.5605;0.6322;0.6416;0.7621,0,fabricated,0
+1212_0273.jpg,N1,开始,A_iou>=0.5,0.807,after his,TEXT_MISMATCH,/content/data/hdflowmind/validation/images/1212_0273.jpg,0.3590;0.0664;0.5222;0.1367,1,,1
+1212_0273.jpg,N2,数据,A_iou>=0.5,0.899,with,TEXT_MISMATCH,/content/data/hdflowmind/validation/images/1212_0273.jpg,0.3590;0.1943;0.5222;0.2607,1,,1
+1212_0273.jpg,N3,X=1?,A_iou>=0.5,0.639,XF1 ?,TEXT_MISMATCH,/content/data/hdflowmind/validation/images/1212_0273.jpg,0.3590;0.3340;0.5222;0.3994,1,,1
+1212_0273.jpg,N4,是,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/validation/images/1212_0273.jpg,0.4178;0.4355;0.5679;0.5088,1,,1
+1212_0273.jpg,N5,执行,E_unsupported,0.057,,FABRICATION_candidate,/content/data/hdflowmind/validation/images/1212_0273.jpg,0.3590;0.4736;0.5222;0.5391,1,,1
+1212_0273.jpg,N6,X=1,A_iou>=0.5,0.578,lxii .,TEXT_MISMATCH,/content/data/hdflowmind/validation/images/1212_0273.jpg,0.5679;0.4639;0.6658;0.5273,1,,1
+1212_0273.jpg,N7,否,A_iou>=0.5,0.549,x-3 ?,TEXT_MISMATCH,/content/data/hdflowmind/validation/images/1212_0273.jpg,0.4178;0.5615;0.5679;0.6348,0,wrong_char,0
+1212_0273.jpg,N8,X=3?,C_centre_ok,0.0,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1212_0273.jpg,0.3590;0.5879;0.5222;0.6621,1,,1
+1212_0273.jpg,N9,是,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/validation/images/1212_0273.jpg,0.4178;0.6865;0.5679;0.7598,0,wrong_char,0
+1212_0273.jpg,N10,X=2,B_iou_0.3-0.5,0.482,X2 2 .,TEXT_MISMATCH,/content/data/hdflowmind/validation/images/1212_0273.jpg,0.5679;0.6689;0.7050;0.7344,1,,1
+1227_0026.jpg,N1,begin,A_iou>=0.5,0.833,begin .,TEXT_AGREE,/content/data/hdflowmind/train/images/1227_0026.jpg,0.2930;0.0872;0.4570;0.2148,1,,1
+1227_0026.jpg,N2,ok?,B_iou_0.3-0.5,0.421,oke .,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1227_0026.jpg,0.3174;0.2240;0.4883;0.5326,1,,1
+1227_0026.jpg,N3,No,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1227_0026.jpg,0.4414;0.3672;0.5918;0.4987,1,,1
+1227_0026.jpg,N4,Yes,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1227_0026.jpg,0.3174;0.5326;0.4883;0.6771,1,,1
+1227_0026.jpg,N5,beautiful,A_iou>=0.5,0.686,beautful .,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1227_0026.jpg,0.3174;0.6875;0.4961;0.8151,1,,1
+1222_0075.jpg,N1,exact handwritten text,A_iou>=0.5,0.846,,PLACEHOLDER_ECHO,/content/data/hdflowmind/validation/images/1222_0075.jpg,0.1416;0.1510;0.3691;0.3255,0,template_echo,1
+1222_0075.jpg,N2,LIMK,A_iou>=0.5,0.878,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1222_0075.jpg,0.4971;0.1419;0.7041;0.3216,0,fabricated,0
+1222_0075.jpg,N3,5000 phone e,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/validation/images/1222_0075.jpg,0.7441;0.4036;0.8838;0.5820,0,fabricated,0
+1225_0075.jpg,N1,First,A_iou>=0.5,0.955,to,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1225_0075.jpg,0.0161;0.0723;0.1998;0.4102,1,,1
+1225_0075.jpg,N2,dog,A_iou>=0.5,0.943,no,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1225_0075.jpg,0.3545;0.2734;0.6348;0.4824,1,,1
+1225_0075.jpg,N3,apple,A_iou>=0.5,0.915,00,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1225_0075.jpg,0.3523;0.5635;0.5392;0.8672,0,wrong_char,0
+1225_0075.jpg,N4,goat,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1225_0075.jpg,0.5371;0.5605;0.7809;0.7529,0,wrong_char,0
+1225_0075.jpg,N5,hi,A_iou>=0.5,0.909,s ...,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1225_0075.jpg,0.7948;0.3057;0.9774;0.6641,0,wrong_char,0
+1228_0014.jpg,N1,data?,A_iou>=0.5,0.593,data .,TEXT_AGREE,/content/data/hdflowmind/validation/images/1228_0014.jpg,0.3564;0.1276;0.6318;0.3568,1,,1
+1228_0014.jpg,N2,1,B_iou_0.3-0.5,0.312,i ),TEXT_MISMATCH,/content/data/hdflowmind/validation/images/1228_0014.jpg,0.2139;0.4479;0.3623;0.6471,0,wrong_char,0
+1228_0014.jpg,N3,11,D_weak_overlap,0.27,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1228_0014.jpg,0.6426;0.4128;0.7676;0.6367,0,wrong_char,0
+1228_0033.jpg,N1,exact handwritten text,D_weak_overlap,0.13,,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1228_0033.jpg,0.0964;0.1611;0.7669;0.8594,0,template_echo,1
+1222_0029.jpg,N1,exact handwritten text,A_iou>=0.5,0.611,fo,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1222_0029.jpg,0.3008;0.6182;0.3975;0.7199,0,template_echo,0
+1222_0029.jpg,N2,hub,B_iou_0.3-0.5,0.472,hub .,TEXT_AGREE,/content/data/hdflowmind/train/images/1222_0029.jpg,0.5303;0.5477;0.6709;0.6886,0,wrong_char,0
+1223_0060.jpg,N1,exact handwritten text,B_iou_0.3-0.5,0.5,,PLACEHOLDER_ECHO,/content/data/hdflowmind/train/images/1223_0060.jpg,0.3959;0.2422;0.6637;0.3581,0,template_echo,1
+1223_0060.jpg,N2,B,E_unsupported,0.0,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1223_0060.jpg,0.7312;0.5312;0.8309;0.6510,1,,1
+1227_0034.jpg,N1,星,B_iou_0.3-0.5,0.328,of,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1227_0034.jpg,0.4463;0.1120;0.5771;0.2865,0,wrong_char,0
+1227_0034.jpg,N2,西,C_centre_ok,0.083,,NEEDS_EYES,/content/data/hdflowmind/train/images/1227_0034.jpg,0.4463;0.2865;0.5771;0.4609,1,,1
+1227_0034.jpg,N3,奥,D_weak_overlap,0.166,,NEEDS_EYES,/content/data/hdflowmind/train/images/1227_0034.jpg,0.4463;0.4609;0.5771;0.6354,1,,1
+1212_0076.jpg,N1,流程图,B_iou_0.3-0.5,0.34,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0076.jpg,0.0547;0.0650;0.2725;0.4146,0,fabricated,0
+1212_0076.jpg,N2,开始,D_weak_overlap,0.17,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0076.jpg,0.3105;0.1734;0.5596;0.3428,0,fabricated,0
+1212_0076.jpg,N3,步骤1,A_iou>=0.5,0.534,"# """,TEXT_MISMATCH,/content/data/hdflowmind/train/images/1212_0076.jpg,0.3105;0.4444;0.5596;0.6274,0,wrong_char,0
+1212_0076.jpg,N4,步骤2,D_weak_overlap,0.192,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0076.jpg,0.3105;0.6775;0.5596;0.8604,0,wrong_char,0
+1212_0076.jpg,N5,步骤3,E_unsupported,0.092,,FABRICATION_candidate,/content/data/hdflowmind/train/images/1212_0076.jpg,0.7012;0.3252;0.8994;0.5081,0,wrong_char,0
+1212_0076.jpg,N6,结束,B_iou_0.3-0.5,0.398,,NEEDS_EYES,/content/data/hdflowmind/train/images/1212_0076.jpg,0.9180;0.2683;1.0342;0.5596,0,fabricated,0
+1212_0124.jpg,N1,业务层,C_centre_ok,0.279,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1212_0124.jpg,0.2510;0.1744;0.4570;0.3361,1,,1
+1212_0124.jpg,N2,中间层,D_weak_overlap,0.137,,NEEDS_EYES,/content/data/hdflowmind/validation/images/1212_0124.jpg,0.2510;0.4149;0.4570;0.5767,1,,1
+1212_0124.jpg,N3,通用,E_unsupported,0.092,,FABRICATION_candidate,/content/data/hdflowmind/validation/images/1212_0124.jpg,0.2510;0.6512;0.4570;0.8017,1,,1
+1218_0053.jpg,N1,A,A_iou>=0.5,0.522,a,TEXT_AGREE,/content/data/hdflowmind/train/images/1218_0053.jpg,0.4453;0.1831;0.5264;0.3568,1,,1
+1218_0053.jpg,N2,B,C_centre_ok,0.182,,NEEDS_EYES,/content/data/hdflowmind/train/images/1218_0053.jpg,0.4453;0.3568;0.5264;0.5305,1,,1
+1218_0053.jpg,N3,D,C_centre_ok,0.133,,NEEDS_EYES,/content/data/hdflowmind/train/images/1218_0053.jpg,0.4453;0.5305;0.5264;0.7042,0,wrong_char,0

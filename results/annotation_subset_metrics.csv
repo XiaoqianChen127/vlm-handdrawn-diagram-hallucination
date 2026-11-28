@@ -1,0 +1,9 @@
+metric,estimate,ci_low,ci_high,numerator,denominator,unit,note
+node_recall_iou05,0.2812,0.2,0.3734,72,256,"per node/edge, cluster bootstrap over images",restricted to the 50 annotated diagrams
+node_omission_rate,0.7188,0.6266,0.8,184,256,"per node/edge, cluster bootstrap over images",restricted to the 50 annotated diagrams
+loose_agreement,0.6974,0.6147,0.7828,159,228,"per node/edge, cluster bootstrap over images",restricted to the 50 annotated diagrams
+fabrication_candidates_tierE,0.193,0.1206,0.262,44,228,"per node/edge, cluster bootstrap over images",restricted to the 50 annotated diagrams
+edge_precision,0.0054,0.0,0.0184,1,186,"per node/edge, cluster bootstrap over images",restricted to the 50 annotated diagrams
+edge_recall,0.0088,0.0,0.0294,1,113,"per node/edge, cluster bootstrap over images",restricted to the 50 annotated diagrams
+per_image_node_under_detection,0.46,0.3297,0.596,23,50,"per image, Wilson",
+per_image_edge_over_prediction,0.66,0.5215,0.7756,33,50,"per image, Wilson",

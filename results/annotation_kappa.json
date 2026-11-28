@@ -1,0 +1,72 @@
+{
+  "n_worklist_rows": 228,
+  "n_annotated": 228,
+  "n_scored": 204,
+  "n_template_echo": 24,
+  "n_errors": 70,
+  "text_error_rate": {
+    "estimate": 0.3431,
+    "ci95": [
+      0.2814,
+      0.4106
+    ],
+    "unit": "per adjudicated predicted node",
+    "ci_method": "Wilson score"
+  },
+  "error_type_breakdown": {
+    "wrong_char": 42,
+    "fabricated": 28
+  },
+  "per_category": {
+    "TEXT_MISMATCH": {
+      "n": 73,
+      "errors": 22
+    },
+    "NEEDS_EYES": {
+      "n": 62,
+      "errors": 25
+    },
+    "FABRICATION_candidate": {
+      "n": 43,
+      "errors": 21
+    },
+    "TEXT_AGREE": {
+      "n": 26,
+      "errors": 2
+    }
+  },
+  "second_pass": {
+    "n": 228,
+    "raw_agreement": 0.8903508771929824,
+    "cohen_kappa": 0.7666994106090373
+  },
+  "second_pass_excluding_echoes": {
+    "n": 204,
+    "raw_agreement": 0.9558823529411765,
+    "cohen_kappa": 0.9011202068074106
+  },
+  "error_type_by_category": {
+    "TEXT_MISMATCH": {
+      "wrong_char": 20,
+      "fabricated": 2
+    },
+    "NEEDS_EYES": {
+      "fabricated": 12,
+      "wrong_char": 13
+    },
+    "FABRICATION_candidate": {
+      "fabricated": 14,
+      "wrong_char": 7
+    },
+    "TEXT_AGREE": {
+      "wrong_char": 2
+    }
+  },
+  "coding_rules": {
+    "correct": "model_text matches the handwriting; punctuation, case and spacing differ",
+    "wrong_char": "the right word is targeted but characters are wrong, truncated or added",
+    "fabricated": "no legible text at that location, or the label matches nothing in the image",
+    "language_switch": "transcribed into a different writing system, e.g. Chinese read as kana",
+    "template_echo": "model_text reproduces the prompt's example string verbatim"
+  }
+}
