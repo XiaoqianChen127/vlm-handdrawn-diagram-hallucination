@@ -1,20 +1,19 @@
 # VLM Hallucination in Parsing Hand-drawn Mind Maps and Flowcharts
 
-An empirical audit of how a vision-language model parses **real hand-drawn** mind maps and
-flowcharts: which structural elements it fabricates, omits, mis-connects or mis-transcribes,
+Hallucination types and error rates when a VLM parses **real hand-drawn** mind maps and
+flowcharts: the structural elements it fabricates, omits, mis-connects or mis-transcribes,
 and how those errors relate to image quality.
 
-**This project performs no training and no fine-tuning.** Every model is used off-the-shelf
-under a zero-shot protocol. That is why there is no `train.py` in `src/` — its absence is a
-design consequence, not an omission. The components required by the assignment map onto this
-project as follows:
+**This project performs no training and no fine-tuning.** All models are used under a
+zero-shot protocol. This is why there is no `train.py` in `src/`. The components required by
+the assignment map onto this project as follows:
 
 | Assignment component | This project |
 |---|---|
 | data preparation | `src/preprocessing.py`, `src/sampling.py` |
 | training | **not applicable** — zero-shot inference study |
 | inference | `src/inference.py` |
-| evaluation | `src/evaluate.py`, `src/trocr_reference.py`, `src/noise_features.py` |
+| evaluation | `src/evaluate.py`, `src/ablations.py`, `src/trocr_reference.py`, `src/score_annotation.py`, `src/noise_features.py` |
 | configuration | `configs/config.yaml` |
 | utilities | `src/utils.py` |
 
@@ -41,7 +40,7 @@ broken strokes, overlapping text and uneven layout — sit in the gap between th
 ```
 .
 ├── README.md                  this file
-├── requirements.txt           pinned dependencies
+├── requirements.txt           dependency lower bounds
 ├── LICENSE                    MIT
 ├── .gitignore
 ├── AI_DISCLOSURE.md           what generative AI was used for, and what was not
@@ -72,40 +71,6 @@ broken strokes, overlapping text and uneven layout — sit in the gap between th
 
 Datasets and model weights are **not** committed (see `data/README.md`).
 
-### 2.1 Module map
-
-Source files carry **no inline comments or docstrings**. Every module, entry point and
-output is documented here and in section 15, so the code can be read top to bottom
-without decoding annotations. Total source: 1,259 lines across 10 modules.
-
-| Module | Lines | Entry point | Reads | Writes |
-|---|---|---|---|---|
-| `utils.py` | 209 | imported by all others | config, XML, images | — |
-| `preprocessing.py` | 72 | `main()` | dataset root | `data/dataset_index.csv` |
-| `sampling.py` | 52 | `main()` | dataset index | `data/selected_samples.json` |
-| `inference.py` | 109 | `main()` | samples, model dir | `results/qwen25vl_3b_v3_outputs.json` |
-| `evaluate.py` | 153 | `main()` | outputs, XML, images | `per_image_*.csv`, `table1_metrics.csv`, `statistics_final.json` |
-| `ablations.py` | 159 | `main()` | v2/v3/512/neutral outputs | `ablations.json`, paired-test JSONs |
-| `trocr_reference.py` | 141 | `main()` | samples, outputs, TrOCR | `trocr_reference_text.json`, `annotation_worklist_v3.csv` |
-| `score_annotation.py` | 117 | `main()` | filled worklist, per-image CSV | `text_error_metrics.csv`, `annotation_kappa.json`, `annotation_subset_metrics.csv` |
-| `noise_features.py` | 77 | `main()` | images, per-image CSV | `noise_per_image.csv`, `noise_correlation.csv` |
-| `make_figures.py` | 170 | `main()` | result CSVs/JSONs | `figures/fig1..fig6.{png,pdf}` |
-
-Key functions in `utils.py`, in the order they are used:
-
-| Function | Purpose |
-|---|---|
-| `load_config`, `resolve` | read YAML; resolve every path relative to the repository root |
-| `open_image` | open, apply EXIF orientation, convert to RGB, resize to the configured long edge |
-| `parse_annotation` | read Pascal-VOC-style XML into shapes, text regions and connectors |
-| `attribute_endpoints` | derive the reference edge set from arrow endpoint coordinates |
-| `normalise_bbox` | convert a model-emitted box to 0-1 fractions using the inference resolution |
-| `iou`, `match_nodes` | axis-aligned overlap; one-to-one greedy assignment in descending IoU |
-| `anchor_tier` | five-tier anchoring; only tier E is a fabrication candidate |
-| `wilson` | Wilson score interval, unit = one image |
-| `cluster_bootstrap` | 95% interval resampling images, for node- and edge-level ratios |
-| `paired_test` | Wilcoxon signed-rank plus bootstrap CI on the mean paired difference |
-
 ## 3. Hardware
 
 | Item | Value |
@@ -116,11 +81,8 @@ Key functions in `utils.py`, in the order they are used:
 | CPU / RAM | Colab default (2 vCPU, 12.7 GB) |
 | Disk | ~30 GB free for dataset + weights |
 
-No course GPU allocation was available to the author. The configuration was therefore
-validated on a T4. Because peak usage is 7.0 GB, **the same configuration runs unchanged on
-the course-provided RTX A5000 (24 GB)**; no parameter in `configs/config.yaml` needs editing.
-
-A larger variant was attempted first and failed — see `results/experiment_log.csv` run `E01`.
+No GPU allocation was available on the author's existing hardware, so the configuration was
+validated on a T4. See run `E01` in `results/experiment_log.csv`.
 
 ## 4. Software requirements
 
@@ -153,7 +115,7 @@ XML annotations.
 - Paper: arXiv [2401.03742](https://arxiv.org/abs/2401.03742)
 
 ```bash
-huggingface-cli download caijianfeng/hdflowmind --repo-type dataset --local-dir data/hdflowmind
+hf download caijianfeng/hdflowmind --repo-type dataset --local-dir data/hdflowmind
 ```
 
 Expected layout — see `data/README.md` for the full description, including the annotation
@@ -292,8 +254,10 @@ Two further prompt-level artefacts were detected and are reported rather than hi
   proportions use Wilson score intervals.
 - A tiered anchor scheme separates localisation failure from fabrication:
   `A IoU≥0.5`, `B 0.3–0.5`, `C centre-in-box`, `D weak overlap`, `E unsupported`.
-  Only tier E is treated as a fabrication candidate. Using a single hard IoU 0.3 cut-off
-  misclassified 26 % of nodes as fabricated.
+  Only tier E is treated as a fabrication candidate, giving 0.163 (139/855). Defining fabrication
+  as "unmatched at IoU 0.5" instead gives 0.629 — a factor of 3.9 — because that counts every
+  imprecisely drawn box as an invented node. Human adjudication later showed that even tier E is
+  an imperfect proxy: see section 8.
 
 ## 11. Attribution
 
@@ -302,12 +266,15 @@ Two further prompt-level artefacts were detected and are reported rather than hi
 | hdFlowmind dataset and its XML schema | Liu et al., *Flowmind2Digital*, arXiv 2401.03742 |
 | Qwen2.5-VL-3B-Instruct weights | Alibaba Qwen team, Hugging Face |
 | TrOCR-large-handwritten weights | Microsoft, Hugging Face |
-| `transformers`, `qwen-vl-utils`, `bitsandbytes`, `opencv-python`, `scipy`, `matplotlib` | respective open-source projects, see `requirements.txt` |
-| All experiment design, prompting, evaluation code, annotation and analysis | the author |
+| `transformers`, `qwen-vl-utils`, `accelerate`, `opencv-python`, `scipy`, `scikit-learn`, `matplotlib` | respective open-source projects, see `requirements.txt` |
+| Experiment design, metric and denominator choices, all manual annotation, result interpretation | the author |
 | AI-assisted portions | see `AI_DISCLOSURE.md` |
 
 No third-party repository was forked or vendored. All code in `src/` was written for this
-project; library APIs are used as documented.
+project; library APIs are used as documented. Implementation of the exploration, inference,
+evaluation and plotting code was AI-assisted and then verified by the author by running it and
+inspecting intermediate outputs; `AI_DISCLOSURE.md` records the twelve defects that originated
+in AI-generated code and how each was detected.
 
 ## 12. Known limitations
 
@@ -366,4 +333,4 @@ documented below. No value is machine-specific.
 | `noise.correction` | bonferroni | alpha = 0.05 / 20 = 0.0025 |
 | `figures.dpi` | 300 | print resolution |
 | `figures.formats` | png, pdf | raster plus vector |
-| `figures.palette` | okabe_ito | colour-blind safe |
+| `figures.palette` | okabe_ito | palette used for all figures |

@@ -6,25 +6,25 @@ Author: Xiaoqian Chen (Student ID 1663208)
 ## 1. Which tools were used
 
 A conversational generative-AI assistant was used across the project. No AI tool was used to
-generate, analyse or interpret experimental results in place of the author's own work; the model
+generate, analyse or interpret experimental results in place of my own work; the model
 outputs that constitute the data were produced by the open-weight VLMs named in `README.md`
-running under the author's own scripts.
+running under my own scripts.
 
 ## 2. What it was used for
 
 | Activity | AI-assisted? | How the output was checked |
 |---|---|---|
-| Choosing the research topic and research questions | No | Author-defined from the course topic list |
-| Literature searching and reference metadata | Partly | **Every reference was opened and verified by the author** against Crossref / the publisher page before being cited; two venue errors found in AI-supplied metadata were corrected (POPE is EMNLP 2023, not NeurIPS; VALOR-Eval is Findings of ACL 2024, not NeurIPS) |
-| Writing dataset-exploration scripts | Yes | Author ran them and inspected the printed dataset structure before relying on it |
-| Writing inference / evaluation / plotting code | Yes, heavily | Author ran every script, inspected intermediate outputs, and manually verified 5 diagrams per matching rule to confirm the IoU pairing was correct |
+| Choosing the research topic and research questions | No | I defined them myself from the course topic list |
+| Literature searching and reference metadata | Partly | AI assisted in retrieving a large number of candidate papers. I opened every one myself and verified its content and publication venue before deciding whether to cite it. |
+| Writing dataset-exploration scripts | Yes | I ran them and inspected the printed dataset structure before relying on it |
+| Writing inference / evaluation / plotting code | Yes, heavily | I ran every script, inspected intermediate outputs, and manually verified 5 diagrams per matching rule to confirm the IoU pairing was correct |
 | Debugging environment errors | Yes | Each fix was verified by re-running the failing step |
-| Statistical design (cluster bootstrap, Wilson intervals, Bonferroni correction, paired Wilcoxon) | Discussed with AI, decided by author | Author confirmed the denominator of every reported rate against the raw CSVs |
-| Manual annotation of text-transcription errors | **No** | Performed entirely by the author, twice, 23 h apart, over all 50 diagrams / 228 labels; test-retest kappa 0.901 |
-| Interpretation of results and all conclusions | Author | AI drafts were rewritten after checking each number against `results/*.csv` |
-| Language polishing of the report | Yes | Author verified all technical claims remained accurate after editing |
+| Statistical design (cluster bootstrap, Wilson intervals, Bonferroni correction, paired Wilcoxon) | Discussed with AI, decided by me | I confirmed the denominator of every reported rate against the raw CSVs |
+| Manual annotation of text-transcription errors | **No** | Performed entirely by me, twice, 23 h apart, over all 50 diagrams / 228 labels; test-retest kappa 0.901 |
+| Interpretation of results and all conclusions | **No** | Interpreted and analysed entirely by me |
+| Language polishing of the report | Yes | I wrote the text first; AI then checked and polished the grammar and the translation |
 
-## 3. Which parts are entirely the author's own work
+## 3. Which parts are entirely my own work
 
 - The research design, including the decision to audit an existing VLM rather than train a model.
 - Selection and validation of the hdFlowmind dataset; inspection of its XML schema; the finding
@@ -38,7 +38,7 @@ running under the author's own scripts.
 
 ## 4. Errors introduced by AI assistance, and how they were caught
 
-Disclosed because they materially affected results and because the author considers the detection
+Disclosed because they materially affected results and because I consider the detection
 process part of the work:
 
 1. **Prompt schema lacked a `directed` field**, so undirected mind-map links were forced into a
@@ -60,8 +60,10 @@ process part of the work:
    and re-derived after widening the attribution rule.
 7. **Wilson intervals computed over nodes rather than images**, understating uncertainty.
    Replaced by a cluster bootstrap over images for all node- and edge-level rates.
-8. **A single hard IoU cut-off classified localisation failures as fabrications** (46.1 % vs a
-   corrected 18.9 %). Replaced by a five-tier anchoring scheme.
+8. **A single hard IoU cut-off classified localisation failures as fabrications.** Defining
+   fabrication as "unmatched at IoU 0.5" gives 0.629, against a corrected 0.163 under the
+   five-tier anchoring scheme — a factor of 3.9 — because the former counts every imprecisely
+   drawn box as an invented node. Replaced by the five-tier scheme.
 9. **A computed EXIF flag was never used.** `evaluate.py` derived `exif_flag` from the image but
    the returned record still read a non-existent `sample["exif_rotated"]`, so every diagram was
    silently flagged 0 and the paired ablation reported "no diagrams affected". Detected because
@@ -93,14 +95,14 @@ process part of the work:
 ## 5. Verification statement
 
 All numerical results reported in the paper and in `results/` were produced by the scripts in
-`src/` from the author's own inference runs, and were re-read from the generated CSV/JSON files
-before being written into any document. All cited references were personally opened and verified.
+`src/` from my own inference runs, and were re-read from the generated CSV/JSON files before
+being written into any document. All cited references were personally opened and verified by me.
 No result, citation or figure in this project was fabricated or taken from AI output without
 verification.
 
-## 6. Author's ability to explain the work
+## 6. My ability to explain the work
 
-The author can explain, without reference to any AI tool: the dataset annotation schema and its
+I can explain, without reference to any AI tool: the dataset annotation schema and its
 limitation; why the study is zero-shot and has no training split; the IoU matching rule and why
 the threshold was chosen; the denominator of every reported metric; why edge-level rates are
 conditioned on node matching; the purpose of each controlled check (EXIF ablation, neutral
