@@ -1,0 +1,42 @@
+# ---- model weights (download via README §6) ----
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# ---- dataset (download via data/README.md) ----
+data/hdflowmind/
+data/hdflowmind.zip
+*.jpg
+*.jpeg
+*.png
+!figures/*.png
+
+# ---- secrets / credentials ----
+.env
+*.token
+secrets.*
+credentials.json
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+
+# ---- IDE / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- scratch ----
+tmp/
+scratch/
+*.log
+*_scratch.*
+CPU_pilot_test.py
