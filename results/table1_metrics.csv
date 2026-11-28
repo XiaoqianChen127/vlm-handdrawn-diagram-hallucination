@@ -9,21 +9,21 @@ under_detect_rate,0.510,0.441,0.579,101,198,per image,Wilson score interval
 exact_node_count,0.384,0.319,0.453,76,198,per image,Wilson score interval
 edge_over_predict,0.667,0.598,0.729,132,198,per image,Wilson score interval
 exact_edge_count,0.157,0.113,0.214,31,198,per image,Wilson score interval
-aggregate_node_ratio,0.832,,,,855 predicted / 1028 reference,ratio of sums
-aggregate_edge_ratio,1.662,,,,703 predicted / 423 reference,ratio of sums
-undirected_share_reference,0.362,,,,153 / 423,share of reference connectors
-undirected_share_predicted,0.000,,,,0 / 703,share of predicted connectors; Fisher exact p=8.73e-75
-placeholder_label_rate,0.064,,,,55 / 855,per predicted node; prompt-template echo excluded from text-error rates
-fabrication_candidate_rate_tierE,0.189,,,,43 / 228,per predicted node on the 50-diagram annotation subset; five-tier anchoring
-localisation_failure_rate_tierCD,0.263,,,,60 / 228,per predicted node on the 50-diagram annotation subset; tiers C+D
+aggregate_node_ratio,0.832,,,,855 predicted / 1028 reference,ratio of sums,
+aggregate_edge_ratio,1.662,,,,703 predicted / 423 reference,ratio of sums,
+undirected_share_reference,0.362,,,,153 / 423,share of reference connectors,
+undirected_share_predicted,0.000,,,,0 / 703,share of predicted connectors; Fisher exact p=8.73e-75,
+placeholder_label_rate,0.064,,,,55 / 855,per predicted node; prompt-template echo excluded from text-error rates,
+fabrication_candidate_rate_tierE,0.163,,,139,855,per predicted node,five-tier anchoring; all 198 diagrams (tier E only). Subset value: see subset_fabrication_candidates_tierE
+localisation_failure_rate_tierCD,0.248,,,212,855,per predicted node,tiers C+D; all 198 diagrams
 exif_ablation_node_count_ratio_delta,0.220,0.135,0.317,,,paired mean difference 0.684 -> 0.904,Wilcoxon signed-rank p=0.00042; n=23 diagrams
 exif_ablation_node_precision_delta,0.325,0.173,0.481,,,paired mean difference 0.051 -> 0.375,Wilcoxon signed-rank p=0.00159; n=23 diagrams
 resolution_node_count_ratio_delta,-0.100,-0.173,-0.027,,,paired mean difference 0.866 -> 0.767 (1024 -> 512 px),Wilcoxon signed-rank p=0.03844; n=50 diagrams
 resolution_node_precision_delta,-0.230,-0.326,-0.131,,,paired mean difference 0.339 -> 0.109 (1024 -> 512 px),Wilcoxon signed-rank p=0.00004; n=50 diagrams
 resolution_loose_agreement_delta,-0.267,-0.380,-0.150,,,paired mean difference 0.716 -> 0.449 (1024 -> 512 px),Wilcoxon signed-rank p=0.00006; n=50 diagrams
 resolution_predicted_edges_delta,-0.620,-1.100,-0.220,,,paired mean difference 3.72 -> 3.10 edges per image,Wilcoxon signed-rank p=0.0035; n=50 diagrams
-coordinate_scale_negative_control,0.005,,,,node precision 0.113 (naive) vs 0.118 (round-to-28) at 512 px,22 vs 23 matched of 195; rules out smart_resize rounding as the cause
-noise_lap_var_vs_loose,-0.241,,,,Spearman rho; p=6.10e-04; Bonferroni-adjusted p=0.012,only 1 of 20 tests survives correction at alpha=0.0025; n=198
+coordinate_scale_negative_control,0.005,,,,node precision 0.113 (naive) vs 0.118 (round-to-28) at 512 px,22 vs 23 matched of 195; rules out smart_resize rounding as the cause,
+noise_lap_var_vs_loose,-0.241,,,,Spearman rho; p=6.10e-04; Bonferroni-adjusted p=0.012,only 1 of 20 tests survives correction at alpha=0.0025; n=198,
 text_error_rate,0.3431,0.2814,0.4106,70,204,per adjudicated predicted node,Wilson score (50-diagram annotation subset; 24 template echoes excluded)
 template_echo_rate,0.1053,,,24,228,per predicted node,instruction-following failure; reported separately from transcription error
 cohen_kappa_excluding_echoes,0.901,,,204,204,test-retest over adjudicated labels,raw agreement 0.956; passes 23 h apart; same annotator
@@ -32,6 +32,12 @@ subset_node_omission_iou05,0.7188,0.6266,0.8000,184,256,per reference node,clust
 subset_node_recall_iou05,0.2812,0.2000,0.3734,72,256,per reference node,cluster bootstrap; restricted to the 50 annotated diagrams
 subset_loose_agreement,0.6974,0.6147,0.7828,159,228,per predicted node,cluster bootstrap; restricted to the 50 annotated diagrams
 subset_fabrication_candidates_tierE,0.1930,0.1206,0.2620,44,228,per predicted node,cluster bootstrap; restricted to the 50 annotated diagrams
-subset_human_confirmed_fabrication,0.1373,,,28,204,per adjudicated predicted node,human error_type=fabricated; geometric rule overstates by 1.4x
+subset_human_confirmed_fabrication,0.1373,,,28,204,per adjudicated predicted node,human error_type=fabricated across all anchor categories; see fabrication_precision_of_tierE and fabrication_recall_of_tierE
 subset_edge_precision,0.0054,0.0000,0.0184,1,186,per predicted edge,cluster bootstrap; restricted to the 50 annotated diagrams
 subset_edge_recall,0.0088,0.0000,0.0294,1,113,per reference edge,cluster bootstrap; restricted to the 50 annotated diagrams
+placeholder_or_empty_label_rate,0.069,,,59,855,per predicted node,55 literal template echoes + 4 empty labels; all 198 diagrams
+arrow_direction_error_matched_only,0.583,0.286,0.900,7,12,per matched directed reference edge,Wilson score; denominator too small to interpret
+exif_ablation_loose_agreement_delta,0.426,0.253,0.599,,,paired mean difference 0.299 -> 0.725,Wilcoxon signed-rank p=0.00060; n=23 diagrams; 17 better / 1 worse / 5 equal
+exif_ablation_pooled_precision_shift,0.0094,,,,,pooled node precision 0.3614 -> 0.3708,same correction pooled over all 198 diagrams; inside the confidence interval
+fabrication_precision_of_tierE,0.326,,,14,43,per adjudicated tier-E candidate,human error_type=fabricated among tier-E candidates; error_type_by_category in annotation_kappa.json
+fabrication_recall_of_tierE,0.500,,,14,28,per human-confirmed fabrication,fabrications occurring inside boxes that did anchor; localisation and fabrication are near-independent
