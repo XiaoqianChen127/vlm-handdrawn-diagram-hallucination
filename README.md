@@ -62,7 +62,7 @@ broken strokes, overlapping text and uneven layout — sit in the gap between th
 ├── scripts/
 │   └── run_all.sh             the full chain in order
 ├── results/
-│   ├── table1_metrics.csv     36 headline metrics with confidence intervals
+│   ├── table1_metrics.csv     42 headline metrics with confidence intervals
 │   ├── experiment_log.csv     every run, including the two aborted attempts
 │   └── README.md              what each file contains and how it was produced
 └── figures/
@@ -273,7 +273,7 @@ Two further prompt-level artefacts were detected and are reported rather than hi
 No third-party repository was forked or vendored. All code in `src/` was written for this
 project; library APIs are used as documented. Implementation of the exploration, inference,
 evaluation and plotting code was AI-assisted and then verified by the author by running it and
-inspecting intermediate outputs; `AI_DISCLOSURE.md` records the twelve defects that originated
+inspecting intermediate outputs; `AI_DISCLOSURE.md` records the eleven defects that originated
 in AI-generated code and how each was detected.
 
 ## 12. Known limitations
@@ -294,7 +294,13 @@ See [`AI_DISCLOSURE.md`](AI_DISCLOSURE.md).
 
 ## 14. License
 
-MIT — see [`LICENSE`](LICENSE). Model weights and the dataset retain their own upstream licences.
+MIT for the source code in this repository — see [`LICENSE`](LICENSE).
+
+Model weights and the dataset are **not** redistributed here and retain their own
+upstream licences. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for the
+scope boundary and for where to verify the licence of each asset. Licensing varies
+across the Qwen2.5-VL family, so the licence of the exact variant used
+(`Qwen2.5-VL-3B-Instruct`) must be checked on its model card.
 
 ## 15. Configuration reference
 
