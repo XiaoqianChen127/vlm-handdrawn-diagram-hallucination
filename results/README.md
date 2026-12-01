@@ -1,7 +1,6 @@
 # results/
 
-Every number reported in the paper comes from a file in this directory. Nothing is
-transcribed by hand.
+Every number reported in the paper comes from a file in this directory. 
 
 ## Files produced by the pipeline
 
@@ -60,7 +59,7 @@ Two rows need care when quoting:
   did anchor (recall 0.500). See `fabrication_precision_of_tierE`, `fabrication_recall_of_tierE`
   and `error_type_by_category` in `annotation_kappa.json`.
 
-## Human annotation (completed)
+## Human annotation
 
 The reference annotations contain no text strings, so `text_error_rate` cannot be derived
 automatically. It was obtained by human adjudication of `annotation_worklist_v3.csv`:
