@@ -1,7 +1,6 @@
 # AI Use Disclosure
 
-Course: CPS 5801 Advanced Artificial Intelligence — Semester Research Project
-Author: Xiaoqian Chen (Student ID 1663208)
+Author: Xiaoqian Chen 
 
 ## 1. Which tools were used
 
