@@ -14,21 +14,14 @@
 
 ```bash
 pip install -U "huggingface_hub[cli]"
-huggingface-cli download caijanfeng/hdflowmind --repo-type dataset --local-dir data/hdflowmind
-```
-
-If the download is slow, set a mirror first:
-
-```bash
-export HF_ENDPOINT=https://hf-mirror.com     # Linux / macOS
-set HF_ENDPOINT=https://hf-mirror.com        # Windows cmd
+hf download caijanfeng/hdflowmind --repo-type dataset --local-dir data/hdflowmind
 ```
 
 ## Expected directory structure
 
 ```
 data/hdflowmind/
-├── simple/          485 pairs — small synthetic/简化 diagrams, EXCLUDED from this study
+├── simple/          485 pairs - small machine-like diagrams, EXCLUDED from this study
 │   ├── images/      1211_0001.jpg …  (512×512 or 768×768)
 │   └── annotations/ 1211_0001.xml …
 ├── train/           775 pairs — real photographed hand-drawn diagrams
