@@ -22,6 +22,29 @@ SOFTWARE.
 
 ---
 
-NOTE: This licence covers the source code in this repository only.
-The hdFlowmind dataset and all model weights (Qwen2.5-VL, TrOCR) are
-distributed under their own upstream licences and are NOT redistributed here.
+NOTE ON SCOPE
+
+This MIT License applies **only to the source code hosted in this repository**.
+
+hdFlowmind dataset, all external model weights (including Qwen2.5-VL and TrOCR)
+are NOT stored or redistributed within this repository. They are subject to their
+own separate upstream license terms. It is the sole responsibility of end users
+to read, understand, and comply with those upstream terms before downloading,
+using, modifying or redistributing those assets.
+
+- hdFlowmind dataset: governed by its own distribution license. Please review
+  the official terms for this dataset.
+- Qwen2.5-VL weights: licensing terms vary by model variant and may be updated
+  by the upstream publisher. Users must verify the license of the exact model
+  variant they intend to use from the official source. Some variants carry
+  non-commercial research-only restrictions.
+- TrOCR code and published weights are distributed under MIT by the upstream
+  maintainer. However, the base IAM handwriting dataset used to train TrOCR
+  imposes non-commercial research-only restrictions. Even though TrOCR weights
+  carry an MIT notice, commercial use of these weights is strongly discouraged.
+  Users must independently review and comply with the IAM dataset license before
+  any use.
+
+This note only clarifies the boundary of this repository's MIT License.
+It does not grant any rights to third-party datasets, models or weights,
+and it does not alter or supersede any upstream licenses.
