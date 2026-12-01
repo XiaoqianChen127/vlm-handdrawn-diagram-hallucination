@@ -16,7 +16,18 @@ transcribed by hand.
 | `trocr_reference_text.json` | `src/trocr_reference.py` | TrOCR transcription of every annotated text region in the 50-diagram subset |
 | `annotation_worklist_v3.csv` | `src/trocr_reference.py` | one row per predicted node with its anchor tier, reference string, category, and three blank columns for human judgement |
 | `noise_correlation.csv` | `src/noise_features.py` | 20 Spearman tests with Bonferroni-adjusted p-values |
-| `annotation_kappa.json` | `src/score_annotation.py` | text-error rate with interval, error-type breakdown, Cohen's kappa |
+| `annotation_kappa.json` | `src/score_annotation.py` | text-error rate with interval, error-type breakdown, two kappas, error type by anchor category |
+| `text_error_metrics.csv` | `src/score_annotation.py` | error rate with Wilson interval and per-category rates |
+| `annotation_subset_metrics.csv` | `src/score_annotation.py` | structural metrics restricted to the same 50 annotated diagrams |
+| `ablations.py` outputs: `ablations.json` | `src/ablations.py` | EXIF paired ablation, coordinate-scale negative control, neutral-placeholder control |
+| `exif_ablation_paired.json` | `src/evaluate.py` | paired EXIF test detail |
+| `resolution_paired.json` | `src/evaluate.py` | paired resolution test detail |
+| `headline_metrics_ci.json` | `src/evaluate.py` | headline estimates with intervals, machine-readable |
+| `noise_per_image.csv` | `src/noise_features.py` | four image-quality proxies and five outcomes, one row per diagram |
+| `qwen25vl_3b_v3_outputs.json` | `src/inference.py` | raw generations, primary run (E04) |
+| `qwen25vl_3b_v2_outputs.json` | `src/inference.py` | raw generations, uncorrected-EXIF control arm (E03) |
+| `qwen25vl_3b_512_outputs.json` | `src/inference.py` | raw generations, 512-px condition (E06) |
+| `qwen25vl_3b_neutral_directed_outputs.json` | `src/inference.py` | raw generations, neutral-placeholder control (E05) |
 
 ## Reading `table1_metrics.csv`
 
@@ -38,10 +49,16 @@ Two rows need care when quoting:
   at IoU 0.5. With node precision at 0.371, the ceiling on edge precision is roughly
   0.371² ≈ 0.14 before any relation error is counted. These numbers therefore describe
   end-to-end structural recovery, **not** the model's ability to perceive a connector.
-- `fabrication_candidate_rate_tierE` (0.189) and `localisation_failure_rate_tierCD` (0.263)
-  come from the five-tier anchoring scheme. Do **not** substitute
-  `1 - node_precision_iou05` for the fabrication rate: that figure (0.629) counts every
-  imprecisely drawn box as an invented node and overstates fabrication by a factor of 3.3.
+- `fabrication_candidate_rate_tierE` (0.163, 139/855) and `localisation_failure_rate_tierCD`
+  (0.248, 212/855) come from the five-tier anchoring scheme over all 198 diagrams. Rows
+  prefixed `subset_` are restricted to the 50 annotated diagrams and must not be quoted
+  interchangeably with them. Do **not** substitute `1 - node_precision_iou05` for the
+  fabrication rate: that figure (0.629) counts every imprecisely drawn box as an invented
+  node and overstates fabrication by a factor of 3.9.
+- Even tier E is an imperfect proxy. Human adjudication assigns `fabricated` to only 14 of 43
+  tier-E candidates (precision 0.326), while 14 of all 28 fabrications occur inside boxes that
+  did anchor (recall 0.500). See `fabrication_precision_of_tierE`, `fabrication_recall_of_tierE`
+  and `error_type_by_category` in `annotation_kappa.json`.
 
 ## Human annotation (completed)
 
