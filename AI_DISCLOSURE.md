@@ -5,105 +5,114 @@ Author: Xiaoqian Chen (Student ID 1663208)
 
 ## 1. Which tools were used
 
-A conversational generative-AI assistant was used across the project. No AI tool was used to
-generate, analyse or interpret experimental results in place of my own work; the model
-outputs that constitute the data were produced by the open-weight VLMs named in `README.md`
-running under my own scripts.
+A conversational generative-AI assistant was used in this project. No AI tool was used
+to generate, analyse or interpret the experimental results. The model outputs that
+constitute the data were produced by the open-weight VLMs named in `README.md`, running
+under my own scripts.
 
 ## 2. What it was used for
 
-| Activity | AI-assisted? | How the output was checked |
-|---|---|---|
-| Choosing the research topic and research questions | No | I defined them myself from the course topic list |
-| Literature searching and reference metadata | Partly | AI assisted in retrieving a large number of candidate papers. I opened every one myself and verified its content and publication venue before deciding whether to cite it. |
-| Writing dataset-exploration scripts | Yes | I ran them and inspected the printed dataset structure before relying on it |
-| Writing inference / evaluation / plotting code | Yes, heavily | I ran every script, inspected intermediate outputs, and manually verified 5 diagrams per matching rule to confirm the IoU pairing was correct |
-| Debugging environment errors | Yes | Each fix was verified by re-running the failing step |
-| Statistical design (cluster bootstrap, Wilson intervals, Bonferroni correction, paired Wilcoxon) | Discussed with AI, decided by me | I confirmed the denominator of every reported rate against the raw CSVs |
-| Manual annotation of text-transcription errors | **No** | Performed entirely by me, twice, 23 h apart, over all 50 diagrams / 228 labels; test-retest kappa 0.901 |
-| Interpretation of results and all conclusions | **No** | Interpreted and analysed entirely by me |
-| Language polishing of the report | Yes | I wrote the text first; AI then checked and polished the grammar and the translation |
+AI assisted in retrieving a large number of candidate papers, but I opened every paper
+myself and verified all of its information before deciding whether to cite it.
+
+AI also assisted in writing the code. I have understood the meaning and purpose of all
+of that code and can explain every part of it. I inspected the intermediate outputs
+myself, and I manually verified five diagrams for each matching rule to confirm that the
+IoU pairing was correct.
+
+The choice of research topic and research questions, the interpretation of the results,
+and all conclusions were decided, interpreted and analysed by me, and I wrote the final
+paper and report myself.
+
+Finally, AI assisted in correcting the English grammar.
 
 ## 3. Which parts are entirely my own work
 
-- The research design, including the decision to audit an existing VLM rather than train a model.
-- Selection and validation of the hdFlowmind dataset; inspection of its XML schema; the finding
-  that annotations carry no text strings, which forced the human-adjudication design.
-- The stratified sampling scheme and the choice of a 200-diagram evaluation budget, with the
-  sample size justified against published benchmarks rather than chosen arbitrarily.
+- The research design, including the decision to audit an existing VLM rather than train
+  a model.
+- Selection and validation of the hdFlowmind dataset; inspection of its XML schema; the
+  finding that the annotations contain no text strings, which forced the human-adjudication
+  design.
+- The stratified sampling scheme and the choice of a 200-diagram evaluation budget, with
+  the sample size justified against published benchmarks rather than chosen arbitrarily.
 - **All manual annotation**, including both passes used for the inter-rater agreement check.
-- Every decision to re-run an experiment after a defect was found (EXIF orientation, coordinate
-  scale, schema fields), and the decision to retract an earlier over-claim about fabricated edges.
-- The interpretation of results, the limitations section, and all conclusions.
+- Every decision to re-run an experiment after a defect was found (EXIF orientation,
+  coordinate scale, schema fields), and the decision to retract an earlier over-claim
+  about fabricated edges.
+- The interpretation of the results, the limitations section, and all conclusions.
 
 ## 4. Errors introduced by AI assistance, and how they were caught
 
-Disclosed because they materially affected results and because I consider the detection
-process part of the work:
+1. **The prompt schema lacked a `directed` field**, so undirected mind-map links were
+   forced into a directed representation. Detected through the instructor's feedback;
+   fixed by adding the field.
 
-1. **Prompt schema lacked a `directed` field**, so undirected mind-map links were forced into a
-   directed representation. Detected by the instructor's feedback; fixed by adding the field.
-2. **Prompt schema lacked a `bbox` field**, making IoU-based node matching impossible. Detected
-   when the first evaluation attempt could not compute precision/recall; fixed by re-running
-   inference with an extended schema.
-3. **Schema example values were imitated by the model.** `"directed":true` was echoed for 100 %
-   of connectors; `"exact handwritten text"` was echoed verbatim in 6.4 % of node labels. The
-   first was tested with a neutral-placeholder control run; the second is reported as a separate
-   error category and excluded from text-error rates.
-4. **A hard-coded coordinate convention** ("long edge = 1000") was wrong; it appeared to work only
-   because 1024 ≈ 1000. Detected when the 512-px condition produced near-zero IoU; verified by
-   measuring per-image maximum coordinate values (median 802 vs 400).
-5. **Missing `ImageOps.exif_transpose`**, so 23 diagrams were fed to the model rotated. Detected
-   from a PIL crop error whose traceback was inconsistent with the annotation coordinates.
-6. **An over-strict gold-edge attribution rule** initially yielded only ~106 reference edges
-   instead of 423, inflating an apparent edge-fabrication rate to 90.9 %. The claim was retracted
-   and re-derived after widening the attribution rule.
-7. **Wilson intervals computed over nodes rather than images**, understating uncertainty.
-   Replaced by a cluster bootstrap over images for all node- and edge-level rates.
+2. **The prompt schema lacked a `bbox` field**, making IoU-based node matching impossible.
+   Detected when the first evaluation attempt could not compute precision or recall;
+   fixed by re-running inference with an extended schema.
+
+3. **Schema example values were imitated by the model.** `"directed":true` was echoed for
+   100 % of connectors, and `"exact handwritten text"` was echoed verbatim in 6.4 % of node
+   labels. The first was tested with a neutral-placeholder control run; the second is
+   reported as a separate error category and excluded from the text-error rates.
+
+4. **A hard-coded coordinate convention** ("long edge = 1000") was wrong; it appeared to
+   work only because 1024 ≈ 1000. Detected when the 512-px condition produced near-zero
+   IoU; verified by measuring per-image maximum coordinate values (median 802 versus 400).
+
+5. **`ImageOps.exif_transpose` was missing**, so 23 diagrams were fed to the model rotated.
+   Detected from a PIL crop error whose traceback was inconsistent with the annotation
+   coordinates.
+
+6. **An over-strict gold-edge attribution rule** initially yielded only about 106 reference
+   edges instead of 423, inflating the apparent edge-fabrication rate to 90.9 %. The claim
+   was retracted and re-derived after widening the attribution rule.
+
+7. **Wilson intervals were computed over nodes rather than images**, understating the
+   uncertainty. Replaced by a cluster bootstrap over images for all node-level and
+   edge-level rates.
+
 8. **A single hard IoU cut-off classified localisation failures as fabrications.** Defining
    fabrication as "unmatched at IoU 0.5" gives 0.629, against a corrected 0.163 under the
-   five-tier anchoring scheme — a factor of 3.9 — because the former counts every imprecisely
-   drawn box as an invented node. Replaced by the five-tier scheme.
-9. **A computed EXIF flag was never used.** `evaluate.py` derived `exif_flag` from the image but
-   the returned record still read a non-existent `sample["exif_rotated"]`, so every diagram was
-   silently flagged 0 and the paired ablation reported "no diagrams affected". Detected because
-   the ablation printed an explicit error branch instead of an empty result; fixed by using the
-   computed value and by failing loudly when the EXIF probe cannot read the image.
-10. **The annotation helper pre-filled the second pass.** Placeholder rows were auto-filled in
-    both passes, so `second_pass` contained 24 machine-generated values rather than human
-    judgements. Because those values were constant, Cohen's kappa came out as exactly 0.0, which
-    would have been misread as unreliable annotation and triggered a needless re-annotation of
-    178 rows. Detected because the doubly-annotated count (24) equalled the placeholder-row count
-    exactly. Fixed in three places: no second-pass pre-fill, auto-filled entries dropped when
-    restoring local storage, and placeholder coding enforced at export.
-11. **Placeholder coding was inconsistently applied.** Only 11 of 24 `PLACEHOLDER_ECHO` rows
-    carried `error_type=template_echo`; the other 13 were scored as ordinary transcriptions,
-    which lowered the reported error rate from 0.3431 to 0.3272. Detected by reconciling
-    per-category counts against the known 24 placeholder rows; fixed by enforcing the coding at
-    export and re-scoring. The corrected figure was verified by hand (70/204) before re-running.
-12. **Two of the paper's own summary claims were initially imprecise, and one was retracted.**
-    An early draft described the geometric fabrication rule as overstating fabrication "by a
-    factor of two", then "by a factor of 1.4", both inferred from ratios of totals with different
-    denominators. The error-type-by-category cross-tabulation later showed this framing was
-    wrong: only 14 of 43 tier-E candidates are fabrications (precision 0.326), while 14 of all 28
-    fabrications occur inside boxes that did anchor (recall 0.500). The rule therefore both
-    over-flags and under-detects. The claim was replaced by the cross-tabulation itself, so the
-    reader can verify it rather than rely on the summary. This is the second conclusion retracted
-    during the project; both retractions came from finer accounting overturning coarser
-    accounting, not from an algorithmic bug.
+   five-tier anchoring scheme — a factor of 3.9 — because the former counts every
+   imprecisely drawn box as an invented node. Replaced by the five-tier scheme.
+
+9. **A computed EXIF flag was never used.** `evaluate.py` derived `exif_flag` from the
+   image, but the returned record still read a non-existent `sample["exif_rotated"]`, so
+   every diagram was silently flagged 0 and the paired ablation reported "no diagrams
+   affected". Detected because the ablation printed an explicit error branch instead of an
+   empty result; fixed by using the computed value, and by failing loudly when the EXIF
+   probe cannot read the image.
+
+10. **The annotation helper pre-filled the second pass.** Placeholder rows were auto-filled
+    in both passes, so `second_pass` contained 24 machine-generated values rather than human
+    judgements. Because those values were constant, Cohen's kappa came out as exactly 0.0,
+    which would otherwise have been misread as unreliable annotation and triggered a
+    needless re-annotation of 178 rows. Detected because the doubly-annotated count (24)
+    equalled the placeholder-row count exactly. Fixed in three places: no second-pass
+    pre-fill, auto-filled entries dropped when restoring local storage, and placeholder
+    coding enforced at export.
+
+11. **Placeholder coding was applied inconsistently.** Only 11 of the 24 `PLACEHOLDER_ECHO`
+    rows carried `error_type=template_echo`; the other 13 were scored as ordinary
+    transcriptions, which lowered the reported error rate from 0.3431 to 0.3272. Detected
+    by reconciling the per-category counts against the known 24 placeholder rows; fixed by
+    enforcing the coding at export and re-scoring. The corrected figure was verified by
+    hand (70/204) before re-running.
 
 ## 5. Verification statement
 
-All numerical results reported in the paper and in `results/` were produced by the scripts in
-`src/` from my own inference runs, and were re-read from the generated CSV/JSON files before
-being written into any document. All cited references were personally opened and verified by me.
-No result, citation or figure in this project was fabricated or taken from AI output without
-verification.
+All numerical results reported in the paper and in `results/` were produced by the scripts
+in `src/` from my own inference runs, and were re-read from the generated CSV/JSON files
+before being written into any document. All cited references were personally opened and
+verified by me. No result, citation or figure in this project was fabricated, or taken
+from AI output without verification.
 
 ## 6. My ability to explain the work
 
 I can explain, without reference to any AI tool: the dataset annotation schema and its
-limitation; why the study is zero-shot and has no training split; the IoU matching rule and why
-the threshold was chosen; the denominator of every reported metric; why edge-level rates are
-conditioned on node matching; the purpose of each controlled check (EXIF ablation, neutral
-placeholder, coordinate-scale negative control); and the reason each re-run was necessary.
+limitations; the IoU matching rule and the basis for choosing its threshold; the meaning
+of the denominator in every reported metric; why edge-level metrics are conditioned on
+node matching; the purpose of each controlled check (the EXIF ablation, the
+neutral-placeholder test, and the coordinate-scale negative control); and why each re-run
+was necessary.

@@ -296,11 +296,11 @@ See [`AI_DISCLOSURE.md`](AI_DISCLOSURE.md).
 
 MIT for the source code in this repository — see [`LICENSE`](LICENSE).
 
-Model weights and the dataset are **not** redistributed here and retain their own
-upstream licences. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for the
-scope boundary and for where to verify the licence of each asset. Licensing varies
-across the Qwen2.5-VL family, so the licence of the exact variant used
-(`Qwen2.5-VL-3B-Instruct`) must be checked on its model card.
+Model weights and the dataset are **not** stored or redistributed here and retain their
+own upstream licence terms. The scope boundary is set out in the NOTE ON SCOPE at the
+end of [`LICENSE`](LICENSE). Licensing varies across the Qwen2.5-VL family, so the
+licence of the exact variant used (`Qwen2.5-VL-3B-Instruct`) must be verified on its
+official model card before use.
 
 ## 15. Configuration reference
 
